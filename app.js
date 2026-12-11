@@ -45,6 +45,8 @@ $('#reading-stage').addEventListener('click',e=>{if(!e.target.closest('button'))
 // active focuses the hidden input and is handled immediately, so the first key
 // never gets lost just because the learner clicked elsewhere on the page.
 document.addEventListener('keydown',e=>{const page=$('#learn-view');const active=document.activeElement;const inControl=active&&(active.matches('input,textarea,select,button,a,[contenteditable="true"]')||active.closest('dialog'));if(!page||page.hidden||inControl||e.metaKey||e.ctrlKey||e.altKey||e.isComposing)return;if(e.key==='Escape'){session?.pause();renderPause();return;}if(e.key==='Enter'||e.key.length===1){e.preventDefault();$('#typing-input').focus({preventScroll:true});if(e.key==='Enter')input('\n');else if(e.key.charCodeAt(0)<=127)input(e.key);}});
+document.addEventListener('keydown',e=>{if(e.key==='Shift'&&!$('#learn-view').hidden){keyboardShift=true;drawKeyboard();}});
+document.addEventListener('keyup',e=>{if(e.key==='Shift'&&!$('#learn-view').hidden){keyboardShift=false;drawKeyboard();}});
 function renderPause(){if(session?.pausedAt!==null)handGuide.cancel();$('#pause-overlay').hidden=session?.pausedAt===null||session?.done||!session;$('#pause').disabled=!session||session.started===null||session.done;$('#pause').textContent=session?.pausedAt!==null?'Resume':'Pause';}
 function pause(){session.pause();renderPause();}function resume(){session.resume();renderPause();$('#typing-input').focus({preventScroll:true});}
 $('#demonstrate-key').onclick=()=>{if(!session.done)handGuide.pressKey(session.expected,true,true);};
