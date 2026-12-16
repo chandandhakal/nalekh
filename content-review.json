@@ -1,0 +1,2558 @@
+{
+  "reviewedOn": "2026-12-16",
+  "recordedOn": "2026-12-16",
+  "method": "Second source comparison and option-ambiguity review by the same assistant. Not independent certification. The record matches the reviewed text; automated tests cannot establish factual truth.",
+  "scope": "Current model MCQs only. Does not establish complete syllabus coverage or incorporation of every later amendment into a legal source.",
+  "corrections": [
+    "Rules 27 and 28 explicitly restricted to specialist posts.",
+    "Mixed-reference scenarios individually recalculated."
+  ],
+  "sources": {
+    "con": {
+      "url": "https://www.constituteproject.org/constitution/Nepal_2015",
+      "locator": "Part 1 articles 1–9 and Part 3 articles 16–48. Headings compared individually."
+    },
+    "sdg": {
+      "url": "https://sdgs.un.org/goals",
+      "locator": "Numbered goals 1–17."
+    },
+    "geo": {
+      "url": "https://whc.unesco.org/en/statesparties/np",
+      "locator": "Nepal property list, inscription years and cultural/natural category."
+    },
+    "charter": {
+      "url": "https://giwmscdnone.gov.np/media/files/good-governance-2064_b3qbiar.pdf",
+      "locator": "Sections 15–23, 25–28, 30–31 and 35–37. Original fictional charter examples map to section 25(2)."
+    },
+    "hardware": {
+      "url": "https://www.ibm.com/think/topics/hardware",
+      "locator": "Internal hardware and external hardware sections. CPU, RAM, GPU, drives, system board, PSU, cooling, keyboard, mouse, printer and scanner."
+    },
+    "win": {
+      "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands",
+      "locator": "Entries copy, move, attrib, dir, mkdir, cd, type and ren."
+    },
+    "word": {
+      "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word",
+      "locator": "Windows tab: frequently used shortcuts, printing, editing text and graphics and hyperlink insertion."
+    },
+    "xl": {
+      "url": "https://support.microsoft.com/en-us/excel/excel-functions-alphabetical",
+      "locator": "Alphabetical entries ABS, AVERAGE, COUNT, COUNTA, COUNTIF, IF, MAX, MIN, ROUND, SUM, SUMIF and TODAY."
+    },
+    "database": {
+      "url": "https://support.microsoft.com/en-us/access/database-basics",
+      "locator": "Tables, Forms, Reports and Queries. Row/record and column/field definitions."
+    },
+    "ppt": {
+      "url": "https://support.microsoft.com/en-us/accessibility/powerpoint/use-keyboard-shortcuts-to-create-powerpoint-presentations",
+      "locator": "Windows tab: frequently used shortcuts and working with objects. Ctrl+D requires a selected shape."
+    },
+    "html": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements",
+      "locator": "Document metadata, text content, inline text, multimedia, tables and forms."
+    },
+    "ipconfig": {
+      "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig",
+      "locator": "Command description: displays TCP/IP configuration."
+    },
+    "ping": {
+      "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ping",
+      "locator": "Command description: ICMP echo and reachability."
+    },
+    "tracert": {
+      "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tracert",
+      "locator": "Command description: intermediate hops and path tracing."
+    },
+    "nslookup": {
+      "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup",
+      "locator": "Command description: DNS diagnostics."
+    },
+    "sec": {
+      "url": "https://www.cyber.gc.ca/en/glossary",
+      "locator": "Authentication, MFA, phishing, ransomware, firewall, virus and anti-virus definitions. Also authorization, least privilege, Trojan, DDoS, social engineering, digital signature, ciphertext, plaintext, intrusion detection and two-factor authentication."
+    },
+    "psc": {
+      "url": "https://psc.gov.np/site_uploads/course/2024020706362365c324e776b76.pdf",
+      "locator": "Pages 3–7, first-paper topics and distribution; pages 11–12, practical timings and typing bands."
+    },
+    "ntb": {
+      "url": "https://ntb.gov.np/en/plan-your-trip/about-nepal/geography",
+      "locator": "Named wetlands and district locations. Outdated elevation/Ramsar count from the same source excluded."
+    },
+    "chart": {
+      "url": "https://digitallibrary.un.org/record/4079829/files/25-00005_un_system_chart_march_2025_english.pdf#page=1",
+      "locator": "Specialised-agency panel; cross-check UN Documentation Guide specialised-agency list."
+    },
+    "nic": {
+      "url": "https://nic.gov.np/files/new_files/constitution-of-nepal.pdf#page=1",
+      "locator": "Articles 8–9, 56–57, 240–243 and schedules 1–9. Cross-check Law Commission Nepali text."
+    },
+    "cs": {
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/305_kk0njjc.pdf#page=1",
+      "locator": "Rules 16–17; Chapter 4 rules 27–28 (specialist posts); Chapter 9 rules 55–56 and 61–62. Specialist scope corrected."
+    },
+    "rti": {
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/rti-act-2007_r5yzccq.pdf#page=6",
+      "locator": "Sections 6–7, 10–11, 18–20, 25 and 27–31. Time limits in section 7(2) and 7(4)."
+    },
+    "eta": {
+      "url": "https://tepc.gov.np/assets/upload/acts/12the-electronic-transaction-act55.pdf#page=3",
+      "locator": "Section 2 subscriber definition and sections 4–5, 8–10, 13–16. Cross-check Law Commission Nepali Act, not Rules."
+    },
+    "science": {
+      "url": "https://science.nasa.gov/solar-system/planets/",
+      "locator": "NASA planet list in orbital order; terrestrial, gas-giant and ice-giant categories."
+    },
+    "hist": {
+      "url": "https://trade.ntb.gov.np/wp-content/uploads/2023/04/cultural-treasures-of-nepal-inside.pdf#page=3",
+      "locator": "NTB Cultural Treasures, History & Culture: Nepal Mandal/Kathmandu Valley, Jaya Verma discovery and Prithvi Narayan Shah."
+    },
+    "economy": {
+      "url": "https://npc.gov.np/content/6462/the-sixteenth-plan--fical-year-2024-25-2028-29-/",
+      "locator": "NPC publication title, Sixteenth Plan 2024/25–2028/29."
+    },
+    "org": {
+      "url": "https://saarc-sec.org/index.php/resources/publications/65-compilation-of-saarc-charterconventionsagreements-1985-2016/file#page=19",
+      "locator": "SAARC Secretariat About SAARC and First Summit Dhaka Declaration, 7–8 December 1985."
+    },
+    "regional": {
+      "url": "https://www.bimstec.org/history",
+      "locator": "History: Bangkok Declaration, four BIST-EC founders, Nepal and Bhutan joining in February 2004."
+    },
+    "food": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "locator": "Micronutrients section: minerals and iodized salt."
+    },
+    "merge": {
+      "url": "https://support.microsoft.com/en-us/word/use-mail-merge-to-personalize-letters",
+      "locator": "Recipient data source, merge fields, Preview Results and completion."
+    },
+    "breaks": {
+      "url": "https://support.microsoft.com/en-us/word/insert-a-section-break",
+      "locator": "Continuous, Next Page, Odd Page and Even Page section break types."
+    },
+    "refs": {
+      "url": "https://support.microsoft.com/en-us/excel/switch-between-relative-and-absolute-references",
+      "locator": "Relative, absolute and mixed references. Each copy example recomputed by row and column displacement."
+    },
+    "design": {
+      "url": "https://support.microsoft.com/en-us/access/database-design-basics",
+      "locator": "Primary keys, subject tables, one-to-many relationships and sample data testing."
+    },
+    "cpu": {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization",
+      "locator": "5.1 CPU, memory, input/output and instruction cycle"
+    },
+    "bits": {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "locator": "5.3 Binary representation, complements and character codes"
+    },
+    "translate": {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-1-models-of-computation",
+      "locator": "4.1 Programming languages and hardware models"
+    },
+    "os": {
+      "url": "https://www.ibm.com/think/topics/operating-systems",
+      "locator": "OS functions, interfaces, kernel and scheduling"
+    },
+    "netcore": {
+      "url": "https://learn.microsoft.com/en-us/windows-server/networking/core-network-guide/core-network-guide",
+      "locator": "Core network design, routers, DNS and DHCP"
+    },
+    "switching": {
+      "url": "https://www.cisco.com/site/us/en/learn/topics/small-business/network-switch-how.html",
+      "locator": "Managed and unmanaged switches, hubs and LAN connectivity"
+    },
+    "management": {
+      "url": "https://openstax.org/books/introduction-business/pages/6-1-the-role-of-management",
+      "locator": "Section 6.1, Table 6.1 and efficiency vs effectiveness"
+    },
+    "effects": {
+      "url": "https://support.microsoft.com/en-us/powerpoint/the-difference-between-animations-and-transitions",
+      "locator": "Animation and transition basics, Morph"
+    },
+    "timing": {
+      "url": "https://support.microsoft.com/en-us/powerpoint/training/animate-text-or-objects",
+      "locator": "Manage animations and effects, order and timing"
+    },
+    "recovery": {
+      "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-restore-and-recovery-in-windows",
+      "locator": "Backup, restore, File History and System Protection"
+    },
+    "asean": {
+      "url": "https://asean.org/about-asean/",
+      "locator": "About ASEAN, founding declaration and accession dates, indexed official excerpt"
+    },
+    "eu": {
+      "url": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_en",
+      "locator": "Maastricht and Lisbon treaty dates"
+    },
+    "records": {
+      "url": "https://www.archives.gov/records-mgmt/scheduling/basics",
+      "locator": "Other common terms, records lifecycle and record formats"
+    },
+    "climate": {
+      "url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/",
+      "locator": "Greenhouse effect and gas list"
+    },
+    "vaccine": {
+      "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination/",
+      "locator": "What is vaccination and how administered"
+    }
+  },
+  "questions": {
+    "con-सम्मानपूर्वक बाँच्न पाउने हक": {
+      "fingerprint": "99c14ca445b85963eb62bf34e55ead196866375185bc6236888f5b8d6224b574",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-स्वतन्त्रताको हक": {
+      "fingerprint": "ce6671a0c707a1c8b159b521599a72287f9479385653b2a1de4b8deb69b248a1",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-समानताको हक": {
+      "fingerprint": "a9b070a030e0c7bae71ad88f5035a5279f80a2b0bd13e4af7ad925e7e9eaf25c",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-सञ्चारको हक": {
+      "fingerprint": "069e92227fbbccf01b580b5b3fc67e500857c24a39b6881435da0862eaf034ed",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-न्याय सम्बन्धी हक": {
+      "fingerprint": "822113488fa8b38ed0f53f2cc0dea06ec828afa1107d97eeed361b2fe6fc9b56",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-अपराध पीडितको हक": {
+      "fingerprint": "31cc2f1871caae3d4c3b7b8b4553a38da7a79540440fa42c71badafb432bac46",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-यातना विरुद्धको हक": {
+      "fingerprint": "6c60570449a4b8562cc4f3b99d1c2d6c601404fba540f65e23754ca3afa776c4",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-निवारक नजरबन्द विरुद्धको हक": {
+      "fingerprint": "6526ea58977db1cd852e89b7a10ccf8e1bb8887d2bcb1799f67d5533d5835eef",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-छुवाछूत तथा भेदभाव विरुद्धको हक": {
+      "fingerprint": "61a5161daa2a37174a0a529938bd369fe370c42032f4ee2101e0a8c667d6e53c",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-सम्पत्तिको हक": {
+      "fingerprint": "cd741f287e1984e90352e4f793bcf25a568ca7ea00e5b9c9da06fbbabade3372",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-धार्मिक स्वतन्त्रताको हक": {
+      "fingerprint": "331f7ff78827b726db9706f61cc9423472eeeb40ea9cbda2d81d341bf3e246c9",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-सूचनाको हक": {
+      "fingerprint": "8c4f09e875a6f724a3f1f5fb2d81614d54cb63fb7f335f2a964b750414d537ae",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-गोपनीयताको हक": {
+      "fingerprint": "af44f493949bfc364821f91b185f713f5ec7b230d2a125de87a6ba4ccab072f9",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-शोषण विरुद्धको हक": {
+      "fingerprint": "70358aa219231088ad75e2f5eeab70f878079f229f5d98f453009a13b6687f5b",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-स्वच्छ वातावरणको हक": {
+      "fingerprint": "9e45879cc08ffa5e58e3ac224e76f06ce935637baaeedaed059ad93b2c69e14a",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-शिक्षा सम्बन्धी हक": {
+      "fingerprint": "67abae9bd44fc35e6bd7b4e78f6df87d507621998d71d0da34e75bf14446ff44",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-भाषा तथा संस्कृतिको हक": {
+      "fingerprint": "afd8c7b9bc0480d2fe437054019494f015259987b2ee1e03fd22d349402c3fe4",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-रोजगारीको हक": {
+      "fingerprint": "4702b9070f23ad3c85c49ddfb34b994825af424338fc96b94ff1ed39b91242e0",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-श्रमको हक": {
+      "fingerprint": "3574b56059fe0320a3e92733f32e9a3c695b06d200ba1165456e4a2399275f9b",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-स्वास्थ्य सम्बन्धी हक": {
+      "fingerprint": "a6de63cfeae4f16ddc8feb945f614831ab4b54745086fb6bb43989c1632f3782",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-खाद्य सम्बन्धी हक": {
+      "fingerprint": "b887027ab348846d6a87ccdd627c5d57e15db67aaf97573bb7d20d78dbbfea15",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-आवासको हक": {
+      "fingerprint": "540fe318db5bb320db431c5f04889f942221e6452009875c78fc34c3f825bd9e",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-महिलाको हक": {
+      "fingerprint": "065564265da6bd4d901276a3be4da7cdc567b7d7569fe8709d5074e141d76f25",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-बालबालिकाको हक": {
+      "fingerprint": "19885b7ba9868023761284249ad350943dcd961b7c82c8d5f8d55019479cd064",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-दलितको हक": {
+      "fingerprint": "2744adbd4e69e4d9130ff327099c5690e886e05b36ec911e6c15ffcde9f47a9f",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-ज्येष्ठ नागरिकको हक": {
+      "fingerprint": "b2da795333714f6a47daf00d5968e1b7e6d3a99f5392b38b782c36382fb3e169",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-सामाजिक न्यायको हक": {
+      "fingerprint": "fbf31deb66b7964b2e2e576e117bf3ed59eb4e55566650b4b298404cf0580673",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-सामाजिक सुरक्षाको हक": {
+      "fingerprint": "c8e886db31e62ed00de46bb3c71f34d2565d06a7b5edc970a1eecf8ae0e106b0",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-उपभोक्ताको हक": {
+      "fingerprint": "e2b451a38f06c87e0eb3a921ac34d39846bbc25747264d6ae04853ff9d20f724",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-देश निकाला विरुद्धको हक": {
+      "fingerprint": "de75d3dc8370e350c52d70f0c7fce380e62fa725b7a5224a4310fdd061e0303b",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-संवैधानिक उपचारको हक": {
+      "fingerprint": "dda3f9bb0dfbc0115502f6dc74b7a063586f2b991efebf719566ad8e1c02d88d",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-मौलिक हकको कार्यान्वयन": {
+      "fingerprint": "4118f61c5f56e0693d3cfdba25c486c598b1d722c1897dd14944a6132734a5f5",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-नागरिकका कर्तव्य": {
+      "fingerprint": "c21a5cd801c46df352f3f9e08088df7d8bc084f7560c60f11e192aa42511a18a",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "sdg-ending poverty": {
+      "fingerprint": "a0d6017930da7f2d560c86c2fa8c136986e36f3533a2e167ebd6e1c0c12baca1",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-ending hunger": {
+      "fingerprint": "2cdb2272f2bb2bba7bada025692a02b1740d330d3e4cad2fde4a9b2d50649d20",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-health and well-being": {
+      "fingerprint": "4d67d25c2e71aef9e5105614ad2cab49c300ec0dc4ec917d2ba6ef3dc4c2b262",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-quality education": {
+      "fingerprint": "7be8a7cf9fa3842d909361267c50ebd845e8f19775df8528ec17e9df76d8b4b7",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-gender equality": {
+      "fingerprint": "d0b25ea311bb12825dce776526ab73cac8c8393e4b99b8f2ec49dcb198b99971",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-clean water and sanitation": {
+      "fingerprint": "144d7447cdd30c8a48776ab90495fc651fdbada8d0b73ed02ae420e53e066d7a",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-affordable and clean energy": {
+      "fingerprint": "bbcbf0143e11e87b0744918558a5be7a7a5c28eac1d6eab898368a88fa5e3edb",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-decent work and economic growth": {
+      "fingerprint": "52f720907076d2aaf9e5b80729fe1535aca20b9e04d5b3c0c067468ff2f4f436",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-industry, innovation and infrastructure": {
+      "fingerprint": "c7325a5e8a172006566fccd8f70215b90da1b5c6ba4e1a86b27f2f6cb058ce34",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-reducing inequalities": {
+      "fingerprint": "e4a2dc4a90cb4639ae9a9b9621b147b4ab1d0e020c7b67a06f7ad7ca5fa5a294",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-sustainable cities and communities": {
+      "fingerprint": "edae8e43d8e11e6829165254959f49ab72d7765eb6215d25238fbbd8dcf68231",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-responsible consumption and production": {
+      "fingerprint": "fd1f3b3a5cecb9614824590250f6eab7e69913f94438c2a858e6f5dcdf077afd",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-climate action": {
+      "fingerprint": "0aa71bebe691b9975640037d3739186ade608cca43462265c91f95a634b68334",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-life below water": {
+      "fingerprint": "51e732f72d463baa29c4e674d0b216e84e4be0287b01662fa7f447def509c4ff",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-life on land": {
+      "fingerprint": "0eca8361f999920519093a2f8efc3c9c764a1149d31c106740094b9325aa0ea7",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-peace, justice and strong institutions": {
+      "fingerprint": "5994012c843f6bd5977a81727b6b0970ee49adecb97af045353c7d84ad483ed5",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "sdg-partnerships for the goals": {
+      "fingerprint": "ab78d2bf6386080b02425eabe7bc7a48c91a6ad2fda4326e9950839d12ac8fb0",
+      "reviewedOn": "2026-12-15",
+      "source": "sdg",
+      "status": "source-compared"
+    },
+    "geo-natural site inscribed in 1984": {
+      "fingerprint": "0c18d8b208da5214b651814e65f7a6ae9cfcfdd15e3c2ca4f1dcf8a2ba18a007",
+      "reviewedOn": "2026-12-15",
+      "source": "geo",
+      "status": "source-compared"
+    },
+    "geo-cultural site inscribed in 1997": {
+      "fingerprint": "ae6a1b414e69187021f53da14dde3c1b7b743a785667e14bcf99aac3e0e802e3",
+      "reviewedOn": "2026-12-15",
+      "source": "geo",
+      "status": "source-compared"
+    },
+    "geo-cultural site inscribed in 1979": {
+      "fingerprint": "945bbe24535124e9d67515d9afcb98d5e0bf6fc4413a454129276dd7766273bd",
+      "reviewedOn": "2026-12-15",
+      "source": "geo",
+      "status": "source-compared"
+    },
+    "geo-natural site inscribed in 1979": {
+      "fingerprint": "f94eea5d6413ee5396339b476f61047810844e3c383cf8d769f7e31356cda907",
+      "reviewedOn": "2026-12-15",
+      "source": "geo",
+      "status": "source-compared"
+    },
+    "charter-समयभित्र निर्णय गर्ने": {
+      "fingerprint": "1b5a882a7b68bb0cf3d654042f91d8c3a20586a800752688ade2521971416e6c",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-निर्णयमा पारदर्शिता": {
+      "fingerprint": "89a0f82b954f0d202408d41f95f2477c74b1d8f189e4b7508b232a9e47e8a0b1",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-निर्णयको आधार र कारण खुलाउने": {
+      "fingerprint": "1ad1de7bc3672f3d5ffa1f25a1fd7e61b5467fb8a6c7dffcf678c7700f095a95",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-स्वार्थ बाझिँदा निर्णय नगर्ने": {
+      "fingerprint": "949b631db69fa5243fd3880e9908115cc917cf5128203f81b6d640e282b35f66",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-कार्यसम्पादन करार": {
+      "fingerprint": "50ef3602c8a0fd61061db19b78323d1304087232549f8211a1f69322871ecb35",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-नागरिक समाज वा सरोकारवालासँग परामर्श": {
+      "fingerprint": "ad816f8db1eb4034022f2088f197ca45604673da0543c5d72c2353cd63c47a58",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-जिम्मेवारी नपन्छाउने": {
+      "fingerprint": "3293bdd1f3ba9a38a9b2c07a392415a39ea84b30a8eda2d6d2c96fec2fed46d7",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-अधिकार प्रत्यायोजन": {
+      "fingerprint": "bc4fb5e8c4576597c2d69e48dfc4be8fb010b16173bb3a298e4651070ab35333",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-पदीय वा पेशागत आचरण": {
+      "fingerprint": "fd9342c644b3cc779ec5bf46c0cf0c5a6654ad73a941d09c70a76fe70ac53be8",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-नागरिक बडापत्र": {
+      "fingerprint": "1e56718fbef7d72110488a0fcf54818210dd759da3085e17c595a2ad6331f88e",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-घुम्ती सेवा": {
+      "fingerprint": "79a9f89448f1ba970be7503623c5e35329359f30db1eae520c865a8046b5c1c0",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-मनासिब सेवा शुल्क": {
+      "fingerprint": "c90a141fa79e904168fedde5fff97b145b49a53dc63e89fc502baaa18bea4423",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-जनसहभागिता र स्वामित्व": {
+      "fingerprint": "37cfda811215073d0d93e4c1afb774ae684941233074faa62b2e4d82f95bb141",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-सार्वजनिक सुनुवाइ": {
+      "fingerprint": "94c8c999292db71619ff1507061feaecf5cfe99a7561abc6a425ca3d6cc411f6",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-गुनासो व्यवस्थापन": {
+      "fingerprint": "487ae332a2e86e7e56260a44d9d7a0a0600bc5f172a95ed7e265942c7c99a02b",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-प्रवक्ता तोक्ने": {
+      "fingerprint": "7614134777d4454387e9abf2612568e250c661f48dc531b0de3e97fbcb3d8a50",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-सूचना प्रविधिको प्रयोग": {
+      "fingerprint": "1c091d11aaf3c832c6cb3bf22c4f9535d3a1ed50bc5cd827d0c1b588ee094cb4",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-प्रमाणपत्रको प्रतिलिपि वितरण": {
+      "fingerprint": "270d38334c0bc8ffcb79a3f5e4981617bbdd056a8571834dc4395ce6a9ac245d",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-फाराम भरी प्रमाणसहित बुझाउने": {
+      "fingerprint": "a483a3dcb160d17724724fbf38f210b8e5ce3a6aac1a6b22c7089d83a28516d7",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-तीन कार्यदिन": {
+      "fingerprint": "37dd5134edccfd901361b738cb0b2559b007b2d01ad745dee02d7dcdd94f6a79",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-शाखा प्रमुख, कोठा ५": {
+      "fingerprint": "c77d3ebf94a80e847060f7da0a7c074ba4adaf8e736ed1b46648348f8fa8341c",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-रु. १००": {
+      "fingerprint": "254744ae7af221559d5779757a051370ad45e52e2fec19ce29225708d7ffe75f",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "hardware-temporary workspace for currently active data": {
+      "fingerprint": "f0aacaa75642f942d666a974658ab3c1633aa0caa9deea0d967759f66f410a8d",
+      "reviewedOn": "2026-12-15",
+      "source": "hardware",
+      "status": "source-compared"
+    },
+    "hardware-executing the main program instructions": {
+      "fingerprint": "fa368e0f39f6675d392178848ae16623ad0316b95609b267e8adb301f5bceb4e",
+      "reviewedOn": "2026-12-15",
+      "source": "hardware",
+      "status": "source-compared"
+    },
+    "hardware-parallel processing for rendering graphics": {
+      "fingerprint": "ee678a4147d9a012b3b5e2a586f63b61e7df1d141cf5cba9c54db1ec13326c22",
+      "reviewedOn": "2026-12-15",
+      "source": "hardware",
+      "status": "source-compared"
+    },
+    "hardware-persistent storage using solid-state media": {
+      "fingerprint": "6cb3e161631ddba85b45b7ca662bd70f0518b2d6331e2a0157d63b6cf3ec556d",
+      "reviewedOn": "2026-12-15",
+      "source": "hardware",
+      "status": "source-compared"
+    },
+    "hardware-connecting internal components on a main circuit board": {
+      "fingerprint": "628cb8be5e284b25e4ecc54eb063a93b3afe6752613721e08982448aabbf3e8e",
+      "reviewedOn": "2026-12-15",
+      "source": "hardware",
+      "status": "source-compared"
+    },
+    "win-copy files without relocating the originals": {
+      "fingerprint": "b0df6ae2085561b539a7a4c6dd7bb503570542f9480ba36c47800603c4d27326",
+      "reviewedOn": "2026-12-15",
+      "source": "win",
+      "status": "source-compared"
+    },
+    "win-relocate a file between directories": {
+      "fingerprint": "bfc6a0ab82491639f9b9b8a30240c1f75cbd658a3f561805a99c28ecf737cbe5",
+      "reviewedOn": "2026-12-15",
+      "source": "win",
+      "status": "source-compared"
+    },
+    "win-display or change attributes such as read-only": {
+      "fingerprint": "3aa0cc54201c6f6521dbf709f274a31cab51496a0c4a4058a7a46d13ff277ace",
+      "reviewedOn": "2026-12-15",
+      "source": "win",
+      "status": "source-compared"
+    },
+    "win-list files and subdirectories": {
+      "fingerprint": "1069bd25ab480ff88c8f476598c12f105f6e4dd05f187688c62b5c8f1e7465a3",
+      "reviewedOn": "2026-12-15",
+      "source": "win",
+      "status": "source-compared"
+    },
+    "win-create a directory": {
+      "fingerprint": "3d50c293307d88664c15952fde60d858223a8982009deb75a8b6178a303e7622",
+      "reviewedOn": "2026-12-15",
+      "source": "win",
+      "status": "source-compared"
+    },
+    "win-change the current directory": {
+      "fingerprint": "4cbe8f760306eac121966867cc0ee3e5250dd1d58bf39da11224d3bf817c700c",
+      "reviewedOn": "2026-12-15",
+      "source": "win",
+      "status": "source-compared"
+    },
+    "win-display a text file in the console": {
+      "fingerprint": "02ef1cc41e40f507d0dbc4aae70e102d02ceba7dbaeb80383a15de17296de344",
+      "reviewedOn": "2026-12-15",
+      "source": "win",
+      "status": "source-compared"
+    },
+    "win-rename a file within its directory": {
+      "fingerprint": "a5230dcb1607192ed337695074f01ed7573ab4b97f1d53480dc7447dddd9f782",
+      "reviewedOn": "2026-12-15",
+      "source": "win",
+      "status": "source-compared"
+    },
+    "word-toggle bold": {
+      "fingerprint": "fc9c4e020591a0a59d713e547bd7fb211210c46686b478484d93a8ca2bbcb1c9",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-toggle italics": {
+      "fingerprint": "e6370fc181e61e44b707fd306389f088c670a7e54067092193b3973590492c77",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-toggle underlining": {
+      "fingerprint": "f2ad336d57b6a7f555e26aa77a27a43de6a48c77b606763e51b730cd8763de41",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-align a paragraph left": {
+      "fingerprint": "5039dafd834254e92d5342c81bf5a6f5bf4a8c90a39fb50a28f3a5ff6d342bcc",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-align a paragraph right": {
+      "fingerprint": "e4a1ad1efddbf9b3dfa25d1418b876aaa98de42182afff05332316f55023ea58",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-center a paragraph": {
+      "fingerprint": "20e38e2a78bc849e223001cb94a62b7f142be985d0c2bc888e375412caa1cfe0",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-save the document": {
+      "fingerprint": "3ee19911575d3d7a233ff1c1c419068b3525ddc656c8fa8f4e706291ae14b5c7",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-open print settings": {
+      "fingerprint": "f30af66fd26894866d00d4c0f9d8240e0420e29ccd65c9badaeed6b24b031936",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-open Replace": {
+      "fingerprint": "c902e4d529a63fa07d91220ae4bf9d227965712a231b314bc8af6af11776e5e2",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-insert a hyperlink": {
+      "fingerprint": "f19434d48bd778893cf272a2de29a16ea61c945d3d2292eb2635aebb778528ba",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-undo the last action": {
+      "fingerprint": "3b7ccf2283a42e40009b7237205023cc19ce5ec06e37d9b762d3664e53f64c4e",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-select all document content in the main editing area": {
+      "fingerprint": "3c6ea509fbf0bf6b35acee00026f3d4120c13cb658b017bee3e8d4221f46a03e",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-open a document": {
+      "fingerprint": "ad76c8818c6c67d157e7db819c8d714e269523198918e492d295a1b0363daf2c",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "word-create a blank document": {
+      "fingerprint": "8932bb5d79e2c3d5cba79a034aa4acd7725b55c718669fa5ee585cab9c6aa517",
+      "reviewedOn": "2026-12-15",
+      "source": "word",
+      "status": "source-compared"
+    },
+    "xl-add all numeric values in a range without a condition": {
+      "fingerprint": "61e9d97b6d09db2008a8f4ccf809e94b07fab014845b76fc5a3604199c82fc79",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "xl-compute the arithmetic mean of a numeric range": {
+      "fingerprint": "e2d9cc7e3ded0c2789e78b95ac01a0ebe9d193b1309aa0ae32ed747d758bfbbe",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "xl-find the largest numeric value": {
+      "fingerprint": "1dfc0de519358b4b8727de365c943d869fc085a9f0086e9e18a5f2b46170bd7f",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "xl-find the smallest numeric value": {
+      "fingerprint": "06818eb773cc6b2d8e293e0234f975a45da9ccfa7c3c68558cdb87edf9c461f9",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "xl-count all numeric cells without a condition in a mixed range": {
+      "fingerprint": "a14534abe166748fc6e9faf4a2e40f16c4d1987fc1315b2dd00a11c4db43f3be",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "xl-count nonempty cells including text": {
+      "fingerprint": "46c49b5911aeaafcd264d2f71e1f966d40d7e98f099604248538b437933e3f9d",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "xl-count cells matching one condition": {
+      "fingerprint": "2be3517973fe316058090a85ecbfca3f340ea2b31c00dfbf43f128df45bdc1a3",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "xl-total amounts meeting one condition": {
+      "fingerprint": "90ce0ca863abe25a42d85ab151a6becea0f40cd14d44b40ef9c4ac1078d5605c",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "xl-round to a specified number of digits": {
+      "fingerprint": "fdb945aa610088863ab9fae57a83c19c11ad694132788df0b9e9f21ec6c0871a",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "xl-choose one of two outputs based on a logical test": {
+      "fingerprint": "56699312e6c657f985f12cff50d6858769d47d64e201187e66335e9300088c43",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "xl-return the magnitude of a real number without its sign": {
+      "fingerprint": "d38a9f2ad28a02698c5e24baeb3b56b76db8d2fcd755019addcf79e793eeb31a",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "xl-return the current date without the time": {
+      "fingerprint": "e7e359b6958373ff1ab57b04620307cb75b26849a106ece402f7703d28ac46fa",
+      "reviewedOn": "2026-12-15",
+      "source": "xl",
+      "status": "source-compared"
+    },
+    "database-one column such as OwnerName": {
+      "fingerprint": "68e60d957067751565054bb4131bc0fe8648c8963d04ed6a53412666cf197ab5",
+      "reviewedOn": "2026-12-15",
+      "source": "database",
+      "status": "source-compared"
+    },
+    "database-one row describing a single entry": {
+      "fingerprint": "215830fb440ff60d17cd86ba51b6d9ad41986f40f6080de288db2bafb2da235a",
+      "reviewedOn": "2026-12-15",
+      "source": "database",
+      "status": "source-compared"
+    },
+    "database-a stored collection of records organized in columns": {
+      "fingerprint": "40ce1ff9ce99fd7806a017436b838ae0b267d73c4c48ea98f90fbd50b6c924f7",
+      "reviewedOn": "2026-12-15",
+      "source": "database",
+      "status": "source-compared"
+    },
+    "database-a request that retrieves records meeting criteria": {
+      "fingerprint": "c1ef997ec4107521fd97ed4e1c5f4b72633602c208af511e02707b6ae69408f3",
+      "reviewedOn": "2026-12-15",
+      "source": "database",
+      "status": "source-compared"
+    },
+    "database-a custom interactive data entry screen": {
+      "fingerprint": "716bed64f5ebf20b68b6bb64f8f94a5fa637817a97efb2a213301b047b6b1973",
+      "reviewedOn": "2026-12-15",
+      "source": "database",
+      "status": "source-compared"
+    },
+    "database-a formatted print layout for grouped results": {
+      "fingerprint": "0402cfaeb457106751ecf08038c3bd411f17a724c546bd80df05d513c7130399",
+      "reviewedOn": "2026-12-15",
+      "source": "database",
+      "status": "source-compared"
+    },
+    "ppt-add a new slide": {
+      "fingerprint": "eef21842d44535d370c89b784cf0540167d3c1ea2ba5056a57d48b7c22656f2c",
+      "reviewedOn": "2026-12-15",
+      "source": "ppt",
+      "status": "source-compared"
+    },
+    "ppt-insert a hyperlink": {
+      "fingerprint": "096d78ce7c83e216225bb975ad59f08ebabaac04acd3629381c70d92017fa7a4",
+      "reviewedOn": "2026-12-15",
+      "source": "ppt",
+      "status": "source-compared"
+    },
+    "ppt-start the slide show from the beginning": {
+      "fingerprint": "21f5038c9cfe0286cde1be0f054d434a1e0e380a966161c6706282c5926f5b17",
+      "reviewedOn": "2026-12-15",
+      "source": "ppt",
+      "status": "source-compared"
+    },
+    "ppt-group selected shapes": {
+      "fingerprint": "e764000e9292ab486d0c762b4f3415375b4bd48a07a0807cab5cedc08f4167d6",
+      "reviewedOn": "2026-12-15",
+      "source": "ppt",
+      "status": "source-compared"
+    },
+    "ppt-duplicate a selected shape": {
+      "fingerprint": "eb2eea2e91ff3c24d2278d9171c1fd04b08cc0c90f0a09d547cae45b45549a9c",
+      "reviewedOn": "2026-12-15",
+      "source": "ppt",
+      "status": "source-compared"
+    },
+    "html-a hyperlink when given an href": {
+      "fingerprint": "ccf5bb5db7df46c169cecffd6c8c74ca554372694c02f7943edc3f67f3f9d508",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "html-an embedded image using src": {
+      "fingerprint": "9139626c0cc06e49d8afa2c0126f1e87b4b330e8eb80e2aec6f066f9b7f0f26d",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "html-a table row": {
+      "fingerprint": "a83721ef85f60d771ff41b0d8fff73af1a7f2a4ba9efd30669a2b98491fd1e40",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "html-a table header cell": {
+      "fingerprint": "daaa6f89b6f159375dc8b0deae71ed2c48030f0addb192962dbca0f27bde5a35",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "html-a table data cell": {
+      "fingerprint": "dcdd73c3b0ed9414496ca045c0ef111912e89e0c9b8cf562e4a02c5c6ae208f3",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "html-an ordered list": {
+      "fingerprint": "e29a292564489b4cf6db702b3b05907758cf809a536a5f2372d023bf9e36b4b3",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "html-an unordered list": {
+      "fingerprint": "e1cf7e6adced4416db40dd6b09981fc4a898777a4993146f8d195a5efee3845c",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "html-one list item": {
+      "fingerprint": "efcc9cc61f2adb2394ab463f18dde0f32c77f21853e32dd29e2f768c5133b3a3",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "html-a section of controls for submitting information": {
+      "fingerprint": "83e776d8438c7b96ea7d072ed47a8c0ce52b1495ae28f0c48e2f890e989613db",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "html-a multiline text input": {
+      "fingerprint": "30bdb28552f87b667f975a64e63044f1d8e817156d6558c00e3d3abdc27b5222",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "html-the highest heading level": {
+      "fingerprint": "fb4fbc453a12c23061d205a9cad59db31753404984306321a72bdbde23ec0a5e",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "html-the document title shown in a browser tab": {
+      "fingerprint": "56673ea1f79c93aaa168c9e1774025bb212d38d2b172fd254972c4c867fe7931",
+      "reviewedOn": "2026-12-15",
+      "source": "html",
+      "status": "source-compared"
+    },
+    "ip-show local adapter IP configuration": {
+      "fingerprint": "44c5b9072afe502f3670a7beee7f57a98e1fb172534854101c9fa192d421d07c",
+      "reviewedOn": "2026-12-15",
+      "source": "ipconfig",
+      "status": "source-compared"
+    },
+    "ip-test reachability using ICMP echo requests and replies": {
+      "fingerprint": "c49a9710cc691fd8f00718a3225b420bd9a6f624d14c0cf3af9fc8c24b17207f",
+      "reviewedOn": "2026-12-15",
+      "source": "ping",
+      "status": "source-compared"
+    },
+    "ip-trace hops toward a destination": {
+      "fingerprint": "67a153e34150c0f8464f5901c121be51dca1f8fc2cdd72815e4a3f31c3d6a227",
+      "reviewedOn": "2026-12-15",
+      "source": "tracert",
+      "status": "source-compared"
+    },
+    "ip-query a DNS server for a record": {
+      "fingerprint": "794ba8dc51b98172559ed2586e0213c75887cc2b80f247727e167a26d81cc8b9",
+      "reviewedOn": "2026-12-15",
+      "source": "nslookup",
+      "status": "source-compared"
+    },
+    "sec-a deceptive message impersonating a trusted party to obtain information": {
+      "fingerprint": "b55477a0e054ff6fd08fbd2a54a3c699a693f5a634ed15e63208caaae23b16b3",
+      "reviewedOn": "2026-12-15",
+      "source": "sec",
+      "status": "source-compared"
+    },
+    "sec-malicious software that demands payment to restore access": {
+      "fingerprint": "c6e377f0212ffef820985362ac8b69031088ab56b28778c9b72c179833a7d83e",
+      "reviewedOn": "2026-12-15",
+      "source": "sec",
+      "status": "source-compared"
+    },
+    "sec-a control filtering network traffic according to rules": {
+      "fingerprint": "c168b645b39442c83a05904912a87a082e156cb1f35a2066c2d0197b6e190c89",
+      "reviewedOn": "2026-12-15",
+      "source": "sec",
+      "status": "source-compared"
+    },
+    "sec-the general process of checking a claimed identity without specifying how many factors": {
+      "fingerprint": "66ca7eebd7c7832e38105c8f0498029cdd9f25a298650be3ccb5d345ce911e56",
+      "reviewedOn": "2026-12-15",
+      "source": "sec",
+      "status": "source-compared"
+    },
+    "sec-explicitly requiring two or more distinct factor categories": {
+      "fingerprint": "c06a2a80bce1975bba709362aa7588c89393998cd1c94a0ac5137b49de66945a",
+      "reviewedOn": "2026-12-15",
+      "source": "sec",
+      "status": "source-compared"
+    },
+    "sec-malicious code that replicates by attaching to host files": {
+      "fingerprint": "9c290bfb51cfc87c02feaf0de062623055c7f558a98caf8f373714129f7977dd",
+      "reviewedOn": "2026-12-15",
+      "source": "sec",
+      "status": "source-compared"
+    },
+    "sec-software designed to detect and remove viruses": {
+      "fingerprint": "058a50c39719ab54b9453ff1122e529422e71c63473350b1f78cf0ef8b785561",
+      "reviewedOn": "2026-12-15",
+      "source": "sec",
+      "status": "source-compared"
+    },
+    "hardware-converts mains electricity into usable computer power": {
+      "fingerprint": "988cc7ffaa38b09980c3d978e7bb121c30ebc408363a275ea9be693884abf27a",
+      "reviewedOn": "2026-12-15",
+      "source": "hardware",
+      "status": "source-compared"
+    },
+    "hardware-moves air to help prevent overheating": {
+      "fingerprint": "23a3dbd6a4b716c9368cde370a64f3d7bbc0c7f2463a29c30cef96c71b9d8e1a",
+      "reviewedOn": "2026-12-15",
+      "source": "hardware",
+      "status": "source-compared"
+    },
+    "hardware-produces hard copy from digital files": {
+      "fingerprint": "e3708a33700cc9bc602ced7393b4cefc8a5e9ece4dea137a399ad376a0da74cb",
+      "reviewedOn": "2026-12-15",
+      "source": "hardware",
+      "status": "source-compared"
+    },
+    "hardware-digitizes a paper document": {
+      "fingerprint": "c6ba9bc8ebbcc0e657db585ae29d14d18cb67876ecbffc57a964a3ce5e9d4db1",
+      "reviewedOn": "2026-12-15",
+      "source": "hardware",
+      "status": "source-compared"
+    },
+    "hardware-enters text through physical keys": {
+      "fingerprint": "c3deb22247344f59842d5a658c64984d4a0e0ac0b0f65846c92f6add33fdbc6f",
+      "reviewedOn": "2026-12-15",
+      "source": "hardware",
+      "status": "source-compared"
+    },
+    "hardware-moves the pointer using a handheld pointing device": {
+      "fingerprint": "b42bf6ff3f00e92435b0dba694f468714390cf210e529a4c78af0d3e64ea08d6",
+      "reviewedOn": "2026-12-15",
+      "source": "hardware",
+      "status": "source-compared"
+    },
+    "psc-ICT Policy": {
+      "fingerprint": "80bd011857fd122e46f8fd2597cd7a68f6167740f2e7fc0e082d4fb33b8263f1",
+      "reviewedOn": "2026-12-15",
+      "source": "psc",
+      "status": "source-compared"
+    },
+    "psc-Electronic Transaction Act": {
+      "fingerprint": "73ef88221b1fde3455266744447be1d77dd2d9aa507f5a67505a1a2ce08edc38",
+      "reviewedOn": "2026-12-15",
+      "source": "psc",
+      "status": "source-compared"
+    },
+    "psc-ITERT Operation and Management Directive": {
+      "fingerprint": "c07d0bd2c5717316ff41d3140451ca57308bb09e900965086c54e74c18f44f72",
+      "reviewedOn": "2026-12-15",
+      "source": "psc",
+      "status": "source-compared"
+    },
+    "psc-Government Website Development and Management Directive": {
+      "fingerprint": "9928610f90bd5cb2874b5f809226c6530d785099f43f700251cbfdaa1cf5fab0",
+      "reviewedOn": "2026-12-15",
+      "source": "psc",
+      "status": "source-compared"
+    },
+    "psc-Information Technology Emergency Response Team": {
+      "fingerprint": "5a941568094f5a7051137d857fa6a2512bf34d3b9c0c0c6dc83db0c414fccfc1",
+      "reviewedOn": "2026-12-15",
+      "source": "psc",
+      "status": "source-compared"
+    },
+    "psc-Government Integrated Data Center": {
+      "fingerprint": "7a5539e695e50e31ee357d935d1c9cebf04d5b7eb2dc786297a702c041c851bd",
+      "reviewedOn": "2026-12-15",
+      "source": "psc",
+      "status": "source-compared"
+    },
+    "psc-National Information Technology Center": {
+      "fingerprint": "af12c16b6ac3fae3f21928a4c31319c6ab26e2bc1719d9871621c87d600c38e9",
+      "reviewedOn": "2026-12-15",
+      "source": "psc",
+      "status": "source-compared"
+    },
+    "psc-the department listed under item 11.5.2": {
+      "fingerprint": "75e1ee560b2b2f124fc41db9ed5864e3f958c10dadd61aa6709e8a124c421ed3",
+      "reviewedOn": "2026-12-15",
+      "source": "psc",
+      "status": "source-compared"
+    },
+    "ntb-बीसहजारी ताल": {
+      "fingerprint": "7ba0001eb1d9a1bfbe058de363226d7aa54a8252ed6cc935e7fa4712fc53c3df",
+      "reviewedOn": "2026-12-15",
+      "source": "ntb",
+      "status": "source-compared"
+    },
+    "ntb-जगदीशपुर जलाशय": {
+      "fingerprint": "4dbb23049c89215ba2338b04d2f6185348a8b18c9a812b51c51da290a7b2eaa6",
+      "reviewedOn": "2026-12-15",
+      "source": "ntb",
+      "status": "source-compared"
+    },
+    "ntb-घोडाघोडी ताल": {
+      "fingerprint": "78ca03b88035f6683e6ed5c3cda3f6084dcbe8dfceb15e191d6c29ba8c99fd58",
+      "reviewedOn": "2026-12-15",
+      "source": "ntb",
+      "status": "source-compared"
+    },
+    "ntb-गोक्यो ताल क्षेत्र": {
+      "fingerprint": "8314af9642212c1e91ca51a71a715b45e195943893266d81baa5c548acc5ac51",
+      "reviewedOn": "2026-12-15",
+      "source": "ntb",
+      "status": "source-compared"
+    },
+    "ntb-फोक्सुण्डो ताल": {
+      "fingerprint": "73a0c38e4efe9bf4655bd30cf66ee70be59f6a1911450163b7000d4ad5d9a1d7",
+      "reviewedOn": "2026-12-15",
+      "source": "ntb",
+      "status": "source-compared"
+    },
+    "ntb-रारा ताल": {
+      "fingerprint": "3f98ea8d7077c63d0c6f92d9d11eefb684ada57e4ce9c34b691ff989fddd546e",
+      "reviewedOn": "2026-12-15",
+      "source": "ntb",
+      "status": "source-compared"
+    },
+    "chart-international civil aviation": {
+      "fingerprint": "549f0a9d0520a1165a4cad16cf8409b417e72a5b609ad1883d077fed5edeacbf",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "chart-international maritime matters": {
+      "fingerprint": "d701c605b9b0220d07f068fae4e3b44fa95fa54c7a647aaf8221ab77ac80a194",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "chart-labour standards": {
+      "fingerprint": "37f73bb1670a53969471ec9aaf0a89a0f78a3808fbbef2386d81c3c09bad8582",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "chart-telecommunications": {
+      "fingerprint": "a5f1c562a6fd4d48c7bf77ee3607dbf7510516ac29fcb74978da48db9b3be4af",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "chart-education, science and culture": {
+      "fingerprint": "e290bd968e345fe9d2ef38d5d22146f520afd5fc25005933d66108cb8037ca1c",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "chart-industrial development": {
+      "fingerprint": "d536f15741392062beeb48de445453c53559d4c43c16be466559937ea4a5652a",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "chart-international postal services": {
+      "fingerprint": "1c5bfe639cb2a0856651286838d3b9b6d0d022972e741b3fb6652e9408b78460",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "chart-world health": {
+      "fingerprint": "30665a257d5adfc778e4fc9af49a5b55131a40d6b147f3c48b3133837cce0ba1",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "chart-intellectual property": {
+      "fingerprint": "f328cdb9f10b72501f21675e611cf2828a9b7d3f241b7d8f947e6c5a1d08a85e",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "chart-weather and meteorology": {
+      "fingerprint": "62253281889c692166b546b8d2076c7611011e21260a62376a9a22c852cd067a",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "chart-food and agriculture": {
+      "fingerprint": "5a4914a6523ed983246b2109329f8baee4307cc3eaad13e57ca3a1a13da1d67e",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "chart-financing agricultural development": {
+      "fingerprint": "71385ff479cfc91abc9fa11acd1ee8e57682d5f7ec1f91dfd9046022234cd07c",
+      "reviewedOn": "2026-12-15",
+      "source": "chart",
+      "status": "source-compared"
+    },
+    "con-मूल कानून": {
+      "fingerprint": "fe0071e3a8cef0e8a92ec1ba0717ebab54d2c8195335cb341e5fa9952c3d6be5",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-सार्वभौमसत्ता र राजकीयसत्ता": {
+      "fingerprint": "5ed367eda23addee148eba550162b671da3c7f26b1e6f351f01556d18cdb9292",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-राष्ट्र": {
+      "fingerprint": "ea7bb10072e809e05d7827c1d3edcea1306ff5174803bc528f5ee8aebd6d3c83",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-नेपाल राज्य": {
+      "fingerprint": "9e9cc2d8a3dd2d33503356785fa3e45d21acf008c3831516cd2caf2b6fc226c1",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-राष्ट्रिय हित": {
+      "fingerprint": "2af5e1fed2759b31cac5089c017e54196988fbcaac98ee660d80676af72a03ba",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-राष्ट्रभाषा": {
+      "fingerprint": "54c6f2ee800bed70bcdbd35c48d52ec8a205ab1d0cccdb5a4f6b34da0cfe7c45",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-सरकारी कामकाजको भाषा": {
+      "fingerprint": "e850b230ec5d5a2922f5ceca0bc5872c0aae4d21633cf675476b1ac16927da9c",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-राष्ट्रिय झण्डा": {
+      "fingerprint": "fa688a1590e2ea2f6f3a2073820559ef77e6945fc645541717f7cbcaf334192d",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "con-राष्ट्रिय गान लगायतका राष्ट्रिय चिन्ह": {
+      "fingerprint": "7ef5c953ea59e8b391f24ea7c76caaf06eefe3cda65e2017e4d52a8ef74c7a3a",
+      "reviewedOn": "2026-12-15",
+      "source": "con",
+      "status": "source-compared"
+    },
+    "nic-राष्ट्रिय झण्डा बनाउने तरिका": {
+      "fingerprint": "2fb7ace7c341328b5645e52a48b72e93e8273e7989be9e771c103afd51c73652",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-राष्ट्रिय गान": {
+      "fingerprint": "2e81f4e72a0905cc5cf908662bf64bfabf483b349f9f85702ba398e18b64a2e4",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-निशान छाप": {
+      "fingerprint": "3fffea209b65c157ebb2b94fbffebce71fb33de60446dc7dcff41ee7e0624d93",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-प्रदेश र सम्बन्धित जिल्लाहरू": {
+      "fingerprint": "55d54f192bb37f1a9d6ae52e265d9dca43713c3b0230f028bc2dcbcbf5e7a874",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-संघको अधिकारको सूची": {
+      "fingerprint": "d34abe632f5965d6a3ac200b21791bfe95c95b9e3becfff53098d50a85a19cc5",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-प्रदेशको अधिकारको सूची": {
+      "fingerprint": "830bb3c0b2ab24c8a4ec42d1344d5a25cf0b35093f1548ec4f3555031ded737c",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-संघ र प्रदेशको साझा अधिकारको सूची": {
+      "fingerprint": "41f3467db5eda17b0d26c5ce475b15d9632a55bb89a50db46a59a9557d6ddf51",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-स्थानीय तहको अधिकारको सूची": {
+      "fingerprint": "727ca7bc7824fb38a812bd77955320c25b667ff531e3efd02f127acae28a074e",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-संघ, प्रदेश र स्थानीय तहको साझा अधिकारको सूची": {
+      "fingerprint": "7301395569d3c01be6c7a5853f39e4716fd65de78cad912bc0554efadcd71c1c",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-महालेखा परीक्षकको पद": {
+      "fingerprint": "41b184549fddef15748fbc819b3f3319eed9225e3cc17138515b39121a5c75b3",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-महालेखा परीक्षकको काम, कर्तव्य र अधिकार": {
+      "fingerprint": "04f76495d8329592c0d156994e090c250c7ca3a0cb9df3ca95ed303ed28b68e8",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-लोक सेवा आयोगको गठन": {
+      "fingerprint": "4c37ffdfc2988d5e6d5f479b557351d958770dd68fb9eb7bacdc1877bd3a27eb",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "nic-लोक सेवा आयोगको काम, कर्तव्य र अधिकार": {
+      "fingerprint": "2ed01a92a8c9b451e3be5af769d61a93b232201f5e038443f29d8926023900df",
+      "reviewedOn": "2026-12-15",
+      "source": "nic",
+      "status": "source-compared"
+    },
+    "cs-नियुक्तिको प्रक्रिया": {
+      "fingerprint": "c6a636546d7ff9b2f4a20fd59adc561052946dd40ceea93f1c76a3d2ace15236",
+      "reviewedOn": "2026-12-15",
+      "source": "cs",
+      "status": "source-compared"
+    },
+    "cs-नियुक्तिपत्र दिने वा रद्द गर्ने": {
+      "fingerprint": "a0a7beb0f6923e19335aab4fa3da9fc2e032eba02b3ea55df07fe754739966bc",
+      "reviewedOn": "2026-12-15",
+      "source": "cs",
+      "status": "source-compared"
+    },
+    "cs-विशेषज्ञ पदमा कार्यरत कर्मचारीको सरुवा": {
+      "fingerprint": "cededd5f38628fbc3e7fcec940098e943bfd855029bcf40102fa15c2b89155c0",
+      "reviewedOn": "2026-12-15",
+      "source": "cs",
+      "status": "source-compared"
+    },
+    "cs-विशेषज्ञ पदमा कार्यरत कर्मचारीको बढुवा": {
+      "fingerprint": "e607a4beed1394f9477755f4bb59a961de5086665a176a96092ea6379d59e8f1",
+      "reviewedOn": "2026-12-15",
+      "source": "cs",
+      "status": "source-compared"
+    },
+    "cs-कार्यालय समय, समयपालन र हाजिरी": {
+      "fingerprint": "8965ccef422d29203e3a0acc53ed093ac6f723b6571f7158516cd946f85a8407",
+      "reviewedOn": "2026-12-15",
+      "source": "cs",
+      "status": "source-compared"
+    },
+    "cs-भैपरी आउने र पर्व बिदा": {
+      "fingerprint": "be9e25511f6dde3eba042675dddf9f81bcdc1d0031fadceae73ca04af6f28036",
+      "reviewedOn": "2026-12-15",
+      "source": "cs",
+      "status": "source-compared"
+    },
+    "cs-अध्ययन बिदा": {
+      "fingerprint": "1216878d666e6db734ec81e00b6f0c91729ae26792c2db3b7668e3cf04885b0c",
+      "reviewedOn": "2026-12-15",
+      "source": "cs",
+      "status": "source-compared"
+    },
+    "cs-असाधारण बिदा": {
+      "fingerprint": "0e1ac969d519711d12ff4def0bb89fc492a93b235d6be173ee39e6ef6aec761d",
+      "reviewedOn": "2026-12-15",
+      "source": "cs",
+      "status": "source-compared"
+    },
+    "rti-सूचना अधिकारीको व्यवस्था": {
+      "fingerprint": "a7a2ae59227f534402302e3a1dcdd305151d2ac21f8e4586a89d316d66899d78",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-सूचना प्राप्त गर्ने कार्यविधि": {
+      "fingerprint": "861bca2995e16f2b8021a415ee9026b45d46a1439a2d5a1419abf59e72ca3057",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-पुनरावेदन": {
+      "fingerprint": "9f9f36f9b689c12e5f038f602dd312b6617f4492618fe28b389d7e35ef79e50e",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-आयोगको व्यवस्था": {
+      "fingerprint": "a0c0589377a522315697abf2901b997f04c4a576e7e820b9eade7943fdcc5d4f",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-पदको शपथ": {
+      "fingerprint": "6a66bd35fa7087076b0c6e4fad5ea4ef345401ea3edadf8579d5b7636f097466",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-आयोगको काम, कर्तव्य र अधिकार": {
+      "fingerprint": "85de047dc52922ff9b3e85cec7788c3107d668b9e2dbe805352c4c5e5b2b85b3",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-अधिकार प्रत्यायोजन": {
+      "fingerprint": "ef72851eb60136125c8b16fca755d3bf0deaf43f3f2410e260705f08bc5c837c",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-वार्षिक प्रतिवेदन": {
+      "fingerprint": "7e04ed9a7a702e0961c93649fc365b5805feff5700ea8fff0b54ad72fc821213",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-सूचनाको वर्गीकरण": {
+      "fingerprint": "fe73f94ec4a42c5d03c4233a14b3ebdd73da87ef04c91706415a7842ff8df893",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-सूचनाको संरक्षण": {
+      "fingerprint": "d3712e0026101d2f729ac9ae2a1bc2ce1024155fba30f42e6992765829336f48",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-सूचनादाताको संरक्षण": {
+      "fingerprint": "544ac10b3370349b640c2e5b336877116e28f096b66840de508d1e66d9a71f39",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-व्यक्तिगत सूचना उपलब्ध गराउने": {
+      "fingerprint": "ef177e1950a43c351b9185db7ae036265f52b0c34dede0f203d7199e8cfe707e",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-सूचनाको दुरुपयोग गर्न नहुने": {
+      "fingerprint": "ed872731239d0860e0b6c8a7c271da002f60b2be97a94296bced37794cdb74a4",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "charter-तोकिएको अधिकार मातहतका अधिकारीलाई दिने": {
+      "fingerprint": "d40dec0aa2357af299f94440b9ef581815555886134d8300169903e8c21d426a",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-निर्णयमा आफ्नै व्यक्तिगत हित जोडिएको अवस्था": {
+      "fingerprint": "008fcef0d4a623445b0fe55588fcf23713c70d033ee52c871362ffd25fb7bf36",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-सेवा, समय र शुल्कको विवरण सबैले देख्ने गरी राख्ने": {
+      "fingerprint": "0bc7218746c340b7e4d21704d5197139b8dd55ce745226f6e882c3b19e061946",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-सरोकारवालालाई बोलाएर सेवा प्रवाहका विषयमा खुला छलफल गर्ने": {
+      "fingerprint": "fda7b2406475c553f2f8a08a7066ef602d1ab3d55b9b6c98d14121f2e5f395cd",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-उजुरी पेटिकाका सुझाव हेरेर सुधारको पहल गर्ने": {
+      "fingerprint": "d39bdf22216d96696de262f8de3a83802b57f6bc92df58995f3452aab3919b02",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "charter-कार्यालयका गतिविधिबारे सार्वजनिक जानकारी दिन तोकिएको अधिकारी": {
+      "fingerprint": "c957ae6092d4539dcfaf1b3d0d838a2364587cb0f3803220da12bc8c95405e9a",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "eta-legal recognition of an electronic record": {
+      "fingerprint": "f79e7a8a4c95e588d01c7278aa2e6221ccdcf4906c44e36cf97d16f3b30ab63a",
+      "reviewedOn": "2026-12-15",
+      "source": "eta",
+      "status": "source-compared"
+    },
+    "eta-legal recognition of a digital signature": {
+      "fingerprint": "cc45fae75806ab8da1d21bd25cfac602cb6eaaeee1ae13b2649df7d75272bac8",
+      "reviewedOn": "2026-12-15",
+      "source": "eta",
+      "status": "source-compared"
+    },
+    "eta-secured electronic records": {
+      "fingerprint": "7a718b020bb09a551d646bbb81645d94f127f8672941055dad23295122839064",
+      "reviewedOn": "2026-12-15",
+      "source": "eta",
+      "status": "source-compared"
+    },
+    "eta-secured digital signatures": {
+      "fingerprint": "682d7cddc51f37df57a01ce85f6e63949d6a8237187e141dce44847e6e6dc933",
+      "reviewedOn": "2026-12-15",
+      "source": "eta",
+      "status": "source-compared"
+    },
+    "eta-attribution of a record to an originator": {
+      "fingerprint": "c8e45fb5d0e45748e5e7fd72a5feb9649554316ec1918d8d06a9940f164d8e87",
+      "reviewedOn": "2026-12-15",
+      "source": "eta",
+      "status": "source-compared"
+    },
+    "eta-appointment of the Controller": {
+      "fingerprint": "bffc9d297bf536eb60e5cbdf9eabfe0eedb0a50096abc5545a0bb8aff8f84920",
+      "reviewedOn": "2026-12-15",
+      "source": "eta",
+      "status": "source-compared"
+    },
+    "eta-duties and powers of the Controller": {
+      "fingerprint": "52eddcb530b4e953e5f3605d3e617e856a3a937cfd3efd8bc35a42b42420ab09",
+      "reviewedOn": "2026-12-15",
+      "source": "eta",
+      "status": "source-compared"
+    },
+    "eta-requirement to obtain a certifying authority licence": {
+      "fingerprint": "e6212d0937fece637a54d76ea55922298d8dc389c7bba1a15f0fff62ad3c73d8",
+      "reviewedOn": "2026-12-15",
+      "source": "eta",
+      "status": "source-compared"
+    },
+    "eta-application for a certifying authority licence": {
+      "fingerprint": "5ab4c518bbb45e61b812b2beca3560247bfd0c3ae9b8e3897b420338d3ba6953",
+      "reviewedOn": "2026-12-15",
+      "source": "eta",
+      "status": "source-compared"
+    },
+    "science-1": {
+      "fingerprint": "37602d2fcc7166e156f670c20dd183dd01ec7028905e31bfd81afa8dc4d2cb70",
+      "reviewedOn": "2026-12-15",
+      "source": "science",
+      "status": "source-compared"
+    },
+    "science-2": {
+      "fingerprint": "1f8ff3055c55ddad6094d3048067c2ec97c2bd76a4db4d3265271edbb7f10230",
+      "reviewedOn": "2026-12-15",
+      "source": "science",
+      "status": "source-compared"
+    },
+    "science-3": {
+      "fingerprint": "66414a7423686eeb1f1659cc7fe9e9c1bf7d1df574957fa05d69b8d986d30762",
+      "reviewedOn": "2026-12-15",
+      "source": "science",
+      "status": "source-compared"
+    },
+    "science-4": {
+      "fingerprint": "8872b6b6fcf9959c214ea8f9e2efd3091d820ffa107a19a6988aa2719c992968",
+      "reviewedOn": "2026-12-15",
+      "source": "science",
+      "status": "source-compared"
+    },
+    "science-5": {
+      "fingerprint": "26a17320ddec6a56f66ba9e646eb58960faeca36495ef3cec6315482fbeb0418",
+      "reviewedOn": "2026-12-15",
+      "source": "science",
+      "status": "source-compared"
+    },
+    "science-6": {
+      "fingerprint": "48432d5b9b0bae0f6db456f58f1507d0861bb31558d673b3546dcd8e7b567b9a",
+      "reviewedOn": "2026-12-15",
+      "source": "science",
+      "status": "source-compared"
+    },
+    "science-7": {
+      "fingerprint": "b55e5013e02aa96a7edd159bf3a688a49848bf0dea27df8be24a7aae1703b327",
+      "reviewedOn": "2026-12-15",
+      "source": "science",
+      "status": "source-compared"
+    },
+    "science-8": {
+      "fingerprint": "2dd0d2959a242cc634e02672a96007a200914b320df9161ac5df708835dcc7c2",
+      "reviewedOn": "2026-12-15",
+      "source": "science",
+      "status": "source-compared"
+    },
+    "hist-नेपाल मण्डल भनेर चिनिने उपत्यका कुन हो?": {
+      "fingerprint": "872db270e3d295c176b4febb935394ace38fe34975c3ef319ed23278f0db7e95",
+      "reviewedOn": "2026-12-15",
+      "source": "hist",
+      "status": "source-compared"
+    },
+    "hist-काठमाडौंको मालिगाउँमा सन् १९९२ मा फेला परेको मूर्ति कुन राजाको थियो?": {
+      "fingerprint": "36db0513fd7290528b5d36b09499f64d9fbff2302fa126b559442b02200c93e8",
+      "reviewedOn": "2026-12-15",
+      "source": "hist",
+      "status": "source-compared"
+    },
+    "hist-काठमाडौं उपत्यका विजय गर्ने गोरखाका राजा को थिए?": {
+      "fingerprint": "251df074a09e21d3972a2065602962a1a42b6c95f8b354144efe4a7a55efa373",
+      "reviewedOn": "2026-12-15",
+      "source": "hist",
+      "status": "source-compared"
+    },
+    "economy-राष्ट्रिय योजना आयोगको सोह्रौँ योजनाको आर्थिक वर्ष अवधि कुन हो?": {
+      "fingerprint": "90820fa9d317a76a4a4c13b5bda4d0aec011202d7b013aad9234670dae8e2928",
+      "reviewedOn": "2026-12-15",
+      "source": "economy",
+      "status": "source-compared"
+    },
+    "org-पहिलो सार्क शिखर सम्मेलन सन् १९८५ मा कहाँ भयो?": {
+      "fingerprint": "32e8306ea263bb52067f13ae73702e4761c7c080eff4b5e61feb150ea058b406",
+      "reviewedOn": "2026-12-15",
+      "source": "org",
+      "status": "source-compared"
+    },
+    "regional-नेपालसँगै फेब्रुअरी २००४ मा BIMSTEC प्रवेश गर्ने देश कुन हो?": {
+      "fingerprint": "a892f35ae4185d25220dad0ee2e133128554d1a8e76a0cce288e96becada30cf",
+      "reviewedOn": "2026-12-15",
+      "source": "regional",
+      "status": "source-compared"
+    },
+    "regional-BIMSTEC स्थापनासँग सम्बन्धित घोषणा कुन हो?": {
+      "fingerprint": "eba48b36168c6cdaf7be28eecda8285ad9d45ca0d07d09d2d702fe8e49d8346f",
+      "reviewedOn": "2026-12-15",
+      "source": "regional",
+      "status": "source-compared"
+    },
+    "regional-BIST-EC का चार प्रारम्भिक सदस्यमा कुन देश थिएन?": {
+      "fingerprint": "065cbea884a453067a2dfa337e8164229469c3ee949ac1caf1eae6bb92dfda7f",
+      "reviewedOn": "2026-12-15",
+      "source": "regional",
+      "status": "source-compared"
+    },
+    "food-Which group contains only minerals?": {
+      "fingerprint": "70ade15bb8b00d45462709dbaf8f2691a57a7af22d3107b9d5e3ae011de6d563",
+      "reviewedOn": "2026-12-15",
+      "source": "food",
+      "status": "source-compared"
+    },
+    "food-Which mineral is deliberately added to iodized salt?": {
+      "fingerprint": "06e77cb9be855bc6ecb4235c5828234a9fb0a193cb96a22dd94c0b0bf5a6de0d",
+      "reviewedOn": "2026-12-15",
+      "source": "food",
+      "status": "source-compared"
+    },
+    "rti-दफा ७(१) अनुसार सूचनाका लागि निवेदन कसलाई दिइन्छ?": {
+      "fingerprint": "f1f5fc121e3f3fe64f2f3a4301221ef7d6a6096815e63b8b31a255423d27fd93",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-दफा ७(४) अनुसार व्यक्तिको जीउज्यानको सुरक्षासँग सम्बन्धित सूचना कति समयभित्र दिनुपर्छ?": {
+      "fingerprint": "5966a42de488a770daddfebcecb3c04ba8fe95f2bd9cb6a7ef957c1b61500eb1",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "rti-दफा ७(२) अनुसार तत्काल दिन नसकिने सामान्य सूचना निवेदन परेको कति दिनभित्र दिनुपर्छ?": {
+      "fingerprint": "4b7c7a47ddc21390c725644754ae9ef2c5f6ab7d673cc719d4fec30db399513c",
+      "reviewedOn": "2026-12-15",
+      "source": "rti",
+      "status": "source-compared"
+    },
+    "charter-सुशासन ऐनको दफा ३१ अनुसार उजुरी पेटिका कहाँ राख्ने?": {
+      "fingerprint": "c1dab1c0ea2d0cab796552ecdd537c0715feae17a802e44260accae3a0dcd4f0",
+      "reviewedOn": "2026-12-15",
+      "source": "charter",
+      "status": "source-compared"
+    },
+    "eta-Under section 14, who issues a licence to a Certifying Authority?": {
+      "fingerprint": "8467bbdee4ddeecf2a1eac4af95921b4e69a69c7bfa88098dfe278c887b35a7e",
+      "reviewedOn": "2026-12-15",
+      "source": "eta",
+      "status": "source-compared"
+    },
+    "eta-Under section 2, who has obtained a certificate under section 31(3)?": {
+      "fingerprint": "49c016c900697a8ecdbbfaacadc4efd50cc9aae756ced1a7fa9b53b87e28b843",
+      "reviewedOn": "2026-12-15",
+      "source": "eta",
+      "status": "source-compared"
+    },
+    "merge-A clerk needs 40 letters with the same layout but different names. Which Word feature is intended for this?": {
+      "fingerprint": "9150f9f64e495250880d8e8126a7ae4e922efbdcce592d659727ed0b597dac78",
+      "reviewedOn": "2026-12-15",
+      "source": "merge",
+      "status": "source-compared"
+    },
+    "merge-Which part of a mail merge supplies names and addresses?": {
+      "fingerprint": "8547e36a8ae13f7e94901e293b784f7e73c779bdd0b1691940206f7d1f7bfb49",
+      "reviewedOn": "2026-12-15",
+      "source": "merge",
+      "status": "source-compared"
+    },
+    "merge-Before completing a letter merge, what should you check with Preview Results?": {
+      "fingerprint": "24c1a70d1bb026292065f0348404cd94d253fedd056544b184243c7a05edf455",
+      "reviewedOn": "2026-12-15",
+      "source": "merge",
+      "status": "source-compared"
+    },
+    "merge-A field called FirstName is inserted into a main document. During the merge it is replaced with what?": {
+      "fingerprint": "2f3770735dad934473a16b621b01caca17ba275a5151a02eb50b58675c27900d",
+      "reviewedOn": "2026-12-15",
+      "source": "merge",
+      "status": "source-compared"
+    },
+    "breaks-Which Word break starts a new section on the same page?": {
+      "fingerprint": "ccf157d8d7af88c54b556b01dbb78ea056db8af76bbe27834cf4410713133cb5",
+      "reviewedOn": "2026-12-15",
+      "source": "breaks",
+      "status": "source-compared"
+    },
+    "breaks-Which Word break starts the next section on the following page?": {
+      "fingerprint": "0a3f5366d0d06e5042722fcc7fbfc1a04a8b4d145d34e1d13a4a58b057e3d63c",
+      "reviewedOn": "2026-12-15",
+      "source": "breaks",
+      "status": "source-compared"
+    },
+    "breaks-You need different columns within one page. Which section break is designed for this?": {
+      "fingerprint": "090ca46d9ddf9deb152767b780e57b47b8d64cd865dbffa47eb2c4904790ff3b",
+      "reviewedOn": "2026-12-15",
+      "source": "breaks",
+      "status": "source-compared"
+    },
+    "breaks-A section should begin on the next odd-numbered page. Which break fits?": {
+      "fingerprint": "215996c9c680cf44c916b7839349e8072dd4a5ad759d706193368551cd2cc511",
+      "reviewedOn": "2026-12-15",
+      "source": "breaks",
+      "status": "source-compared"
+    },
+    "refs-In Excel, copying =B2 one row down changes it to which formula?": {
+      "fingerprint": "a09e77c67f9743d248b03cb332a48473d7e32a0c30246b84fb13706ba3f18e86",
+      "reviewedOn": "2026-12-15",
+      "source": "refs",
+      "status": "source-compared"
+    },
+    "refs-Copy =$B$2 two columns right and one row down. What is the copied formula?": {
+      "fingerprint": "a38366b004f33c125e179409bd30983f5b83d55697b5474579a5f5c5e1d7e83f",
+      "reviewedOn": "2026-12-15",
+      "source": "refs",
+      "status": "source-compared"
+    },
+    "refs-Copy =$B2 one row down and one column right. What is the result?": {
+      "fingerprint": "10c8ab71f8481b0731855ee6acf98c6cdc7fb8142d94dbe605b794d3794b896f",
+      "reviewedOn": "2026-12-15",
+      "source": "refs",
+      "status": "source-compared"
+    },
+    "refs-Copy =B$2 one row down and one column right. What is the result?": {
+      "fingerprint": "81c32fc7c3cf3302625250af4c7e8d03a6522babc974d94f8b65d0448bbce8e8",
+      "reviewedOn": "2026-12-15",
+      "source": "refs",
+      "status": "source-compared"
+    },
+    "refs-Which Excel reference fixes the row while allowing the column to change?": {
+      "fingerprint": "bf8220b7c73f05bdcf86e7eae84613bed89885270048ed0c5c733f17a4745998",
+      "reviewedOn": "2026-12-15",
+      "source": "refs",
+      "status": "source-compared"
+    },
+    "refs-Which Excel reference fixes the column while allowing the row to change?": {
+      "fingerprint": "7476fd32ceb5327f8e8db1713abe331afde19c7b83058e9d1fe9d5e3a002fe69",
+      "reviewedOn": "2026-12-15",
+      "source": "refs",
+      "status": "source-compared"
+    },
+    "design-Which attribute is least suitable as a unique key for people?": {
+      "fingerprint": "966bc92105b2f8cddaea8d0b7841a5d754a594a9c41a0f9abbe74a7cc9e01b33",
+      "reviewedOn": "2026-12-15",
+      "source": "design",
+      "status": "source-compared"
+    },
+    "design-An owner has several payments. Where should the OwnerID be placed to connect each payment to its owner?": {
+      "fingerprint": "e66e30b4b1c2e06a3bcdc725be262e10b4f568f781f107fff592f786dbb877c1",
+      "reviewedOn": "2026-12-15",
+      "source": "design",
+      "status": "source-compared"
+    },
+    "design-Why separate owner details from individual payment records?": {
+      "fingerprint": "30dde1f9b76dbe9c305ad48fbaf73787b3ffd7c1b470f2fde0dc07ac74331da6",
+      "reviewedOn": "2026-12-15",
+      "source": "design",
+      "status": "source-compared"
+    },
+    "design-After drafting tables and relationships, what is a useful design check?": {
+      "fingerprint": "9813cc12d039cce0a0fb071ba4dcf4bfd477fbe83b25b22858de9fe12485a529",
+      "reviewedOn": "2026-12-15",
+      "source": "design",
+      "status": "source-compared"
+    },
+    "cpu-Which CPU unit carries out arithmetic and logical operations?": {
+      "fingerprint": "2272b15eb0e874c64119522dc7fd365547f066dc7a49e2a3c119fe1ba85fd1af",
+      "source": "cpu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "cpu-Which CPU storage holds an instruction or intermediate value temporarily?": {
+      "fingerprint": "2dd823c109619e004d40bac19c85d3523e48c264f93266314d941de103080139",
+      "source": "cpu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "cpu-In the instruction cycle, which action normally comes before decoding?": {
+      "fingerprint": "37182a229c4074f7713890454df767aba74271fcd73de3a8b74b3e547e2638ef",
+      "source": "cpu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "cpu-What happens during instruction decoding?": {
+      "fingerprint": "b593d2d1802d85d5df94d170984cc1f2feb49397fe11e91fce26219da4f0c78c",
+      "source": "cpu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "cpu-What does one byte contain?": {
+      "fingerprint": "73a6fa74e5ace8de67de1c2d799b82f6d43ec66f8f111ed5712ca939112878af",
+      "source": "cpu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "cpu-What values can a single bit hold?": {
+      "fingerprint": "53f957c4e704f7ce0c4f1a2d710f444beec3ce34704752714041e82315b7ade9",
+      "source": "cpu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "cpu-A keyboard is used primarily to do which task?": {
+      "fingerprint": "0690ed0dd990058b2b7d5d29488aee0eb1403c61819e45d731f84d0df711896f",
+      "source": "cpu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "cpu-Which operation is an example of output?": {
+      "fingerprint": "7ac5afd312d3033174183c6f6f840d24ee3cc6e0395bf4093a8e8ac39a718478",
+      "source": "cpu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "cpu-Why does an application use main memory while running?": {
+      "fingerprint": "d4d3c97ae6a0b1903a49b907f3e6f3ac9818968927d26f7d170cd0c08f23470a",
+      "source": "cpu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "cpu-Which term is another name for the CPU in this context?": {
+      "fingerprint": "d54642230ed30b1012a98887bbbc339e1d7bd4e82c43f22d4812d6f8e5d92754",
+      "source": "cpu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-What is the base of the binary number system?": {
+      "fingerprint": "33f905d55482c725401942de3dd38ede23ecb5ef5adb6a6a6f9e013edcf16060",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-What is the base of the decimal number system?": {
+      "fingerprint": "8d07e049ec11ab2ffb45952aa522e06f189cfcabc7c4e4592153a41697a859f9",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-An unsigned 4-bit number can represent how many distinct values?": {
+      "fingerprint": "4e29b61778d3d1aabe68ffcd16c95b2187598d73538b53b2d04bb7e9a200546a",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-What is the largest unsigned value stored in 8 bits?": {
+      "fingerprint": "6f69eb10093eb6801a32313270b41efb9f489706d844a60a80b3548405a94b16",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-What is binary 1011 in decimal?": {
+      "fingerprint": "5e1e8c1ddd6b0dfbe38673ff8a9568ee746256e2be2ebbf5b62b7a2167abeddb",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-What is decimal 13 in binary?": {
+      "fingerprint": "de1887bcf475fbdad81bbc1bdf3095eb6d93e6804f5b95ba13cf4e4a63aba57b",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-What is the decimal value of hexadecimal A?": {
+      "fingerprint": "3eb0472a3c71abc06253cd729196ff398d5f2b630bb090abdc602ccae10834d8",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-How many binary digits correspond to one hexadecimal digit?": {
+      "fingerprint": "08e1e9220cd1ddc8df782462ff411a660c1eb550093abf39c79925c318fa747d",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-Which encoding standard is designed to represent characters across many writing systems?": {
+      "fingerprint": "249ab958688e16c2102b19a5f34dee85cc752c917a33019a868c1226f834def9",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-How many character codes are in the original 7-bit ASCII set?": {
+      "fingerprint": "0238c6aa8e2946ffd8e7943d818d8b65b0c306407ad44367dc96309391338049",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-What does the same bit pattern require before it can be interpreted correctly?": {
+      "fingerprint": "94dbd668120012248c2d3c3e61b447f90891acbb443cfcb54fe04762cf977a64",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-What operation produces the one’s complement of a bit string?": {
+      "fingerprint": "bd82495ae8c9891da5a4d25aa5e2ef3bc0780db85f6368e8add151c9e82ed147",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "bits-How is the two’s complement of a fixed-width bit pattern formed?": {
+      "fingerprint": "5ea064240f6e9678e1dceeae348831adfd4aed374d534b62d0081ae43b16f602",
+      "source": "bits",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "translate-Which representation can the processor execute directly?": {
+      "fingerprint": "16539c514eed2618820de986dc0149fd22f5d3865cbd86d152da033155833874",
+      "source": "translate",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "translate-What is the main purpose of a compiler?": {
+      "fingerprint": "8c97489d3ca9a217a6538bf2a5756118538c6fb1a3178f30af4dafd04c4726a6",
+      "source": "translate",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "translate-Why use a high-level programming language?": {
+      "fingerprint": "ba3823884455d5c41e75117550c199657638a23182a09c1269b6245a578660b1",
+      "source": "translate",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "translate-What does an algorithm describe?": {
+      "fingerprint": "6eee9e93602bb23c77106642b3eb7b1ac33344c9ac537e2be14b44c8e0fd8681",
+      "source": "translate",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-Which software allocates CPU time and memory to programs?": {
+      "fingerprint": "5329318aeddf5a38fc83cc5549fceeaea0ccb65a9f9cdecc1b7fa83d58804ffd",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-Which is a graphical user interface action?": {
+      "fingerprint": "3b0ed12f1598c004f858b0a0d3aa1dbe75aadecf1c875f561b7451680aa99e1a",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-Which interaction is characteristic of a command-line interface?": {
+      "fingerprint": "13c4c5ba01fa123fcecb949cceae5e3812a536f5be5bcc9c5c65a20472649515",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-What is the kernel’s role?": {
+      "fingerprint": "dc344da697062e0b164650a85530f1b00e0550e9342f1aab1576d865ac4ce538",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-Which OS component decides which ready process gets CPU time?": {
+      "fingerprint": "8b85be2fe30733f7930af99a1922398ba72db8ef17b428f6a7712c7de923d8c1",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-What is the purpose of memory management?": {
+      "fingerprint": "d73361f5150f6c07f273cca6ac7d93900f48469038660fe3643720e10758b1f2",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-What is multitasking?": {
+      "fingerprint": "04221b4c396c4e96b30b79ce44e8f0702ac66101c57459de2b0b40b67e585a19",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-What does a file system organize?": {
+      "fingerprint": "c93550e51b18f64d5f9d8eb4de848b5deb5734350b56cf432854830ad0020fbe",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-Which is an operating system rather than a document?": {
+      "fingerprint": "a47dcc93e5cf1e4f28ea55b3bd750580146fe90dc48ec1b028049c323033c94f",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-What is a central purpose of access permissions?": {
+      "fingerprint": "a718358e3c34d2f34b5809d3000eb4e053d7237f26b10904d39f3408ee90e654",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-A program needs to communicate with a printer. Which OS function is directly involved?": {
+      "fingerprint": "ae314ed0f5a1834aba67308d8ef27efd962b71739f6bc49486ef4705f48802da",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-What does a real-time operating system emphasize?": {
+      "fingerprint": "7ef2ae50d381014155c1e1e6cb292b9dfe35dde796bc0181797b1a6c9ada3fa4",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-What is an OS process in ordinary usage?": {
+      "fingerprint": "4809bd92b6070361e3bdf08da45fb7d531a24a9fe94ce9eb6961d4b4d7ccfa0a",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "os-Why monitor system performance?": {
+      "fingerprint": "acf2f2c96cb4636e8899c1dc6e70930c47e5d8b7fcb31b2348b8e1e4eda9723a",
+      "source": "os",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "netcore-Which network service resolves domain names to IP addresses?": {
+      "fingerprint": "d506eb4aa429bed2f9e8607ae0a01341f3f2203ab002944242d26bb042d3fd12",
+      "source": "netcore",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "netcore-Which service can automatically lease an IP address to a client?": {
+      "fingerprint": "aa23bb017a2c5836c77c0714ca42d12857cda337ce6c669c6145d692c8c8da65",
+      "source": "netcore",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "netcore-What is the main role of a router between subnets?": {
+      "fingerprint": "b89523a770bba6d786d347254050376d1104190835c35a1b6d8cb2496f28c055",
+      "source": "netcore",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "netcore-Which DHCP information helps a client reach other networks?": {
+      "fingerprint": "4929825013920c156340bbbf7bfe5f09b11cee0b83fa457324f9e4b922ccaef7",
+      "source": "netcore",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "netcore-Why configure an address statically for an important server in the documented design?": {
+      "fingerprint": "80733cbfd1b83a6ae31b051f0481c6b2091a0daf22c73050257955ac4eb2efd8",
+      "source": "netcore",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "netcore-If IP connectivity works but a hostname lookup fails, which service should be investigated first?": {
+      "fingerprint": "f2011d76a4f08744c579359701f16cbe009bb9af21cbd5045c724c7bcb86253e",
+      "source": "netcore",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "netcore-What administrative task does DHCP reduce?": {
+      "fingerprint": "033b19771434867232ceec31f2253722a4905c550a5bd8555a40a8e0c0fc51dc",
+      "source": "netcore",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "netcore-Two subnets are separated by a router. Why may DHCP forwarding be needed in this design?": {
+      "fingerprint": "c98c2456df7f57e765640eb1f9c2d94cd7f455b4669b17de1c32c4c8961893df",
+      "source": "netcore",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "netcore-Which of these is a network configuration value?": {
+      "fingerprint": "3276a2a45df4c97a4552964fa4d30a635658b5591546a4bcca54dbdc6e1447df",
+      "source": "netcore",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "switching-Which device commonly connects several wired devices within a LAN?": {
+      "fingerprint": "8a95e8d1772eeb50cab6496966b5f7a30e2ba95c94b27c8321891698ea07e2b6",
+      "source": "switching",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "switching-Which switch type provides configurable network controls?": {
+      "fingerprint": "389178cceebe78bb0124b4494e023a63c1286a8f56db09cc2fe20950f7c9bfb1",
+      "source": "switching",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "switching-Which switch type is intended for basic plug-and-play connectivity?": {
+      "fingerprint": "f83af324105643f7f6dc388517bdcfad3c97629cf93313ad956945387caa12bf",
+      "source": "switching",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "switching-What is a LAN?": {
+      "fingerprint": "47dd9642b5fdfad72e3546b86a41114b1eead4035eeb15d10ba31413c5c7c286",
+      "source": "switching",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "switching-An office runs out of wired connection ports. Which device can extend its local connections?": {
+      "fingerprint": "b6f62a8e6e8c576b8871436ac2ef2dc28c92ada161c7ca44327252d9d502b417",
+      "source": "switching",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "management-लक्ष्य तय गरी त्यसलाई पूरा गर्ने उपाय छनोट गर्नु कुन व्यवस्थापकीय कार्य हो?": {
+      "fingerprint": "db343eaaff184eed48846613a22378e93ac626452e29fd2ce2887b06aced0237",
+      "source": "management",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "management-काम, पद र स्रोतको बाँडफाँट मुख्यतः कुन कार्यमा पर्छ?": {
+      "fingerprint": "abfbcd710ee7d440b7d89368fe626597fdf5d4d1c28f9c35e7e0534fd2a6e9af",
+      "source": "management",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "management-कर्मचारीलाई मार्गदर्शन र उत्प्रेरणा दिनु कुन कार्यसँग नजिक छ?": {
+      "fingerprint": "d77745fc0ab0e00174055a7fab0bf3f9cfb75ab699da888cf830a113afa36263",
+      "source": "management",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "management-वास्तविक उपलब्धि मापदण्डसँग तुलना गरी सुधार गर्नु कुन कार्य हो?": {
+      "fingerprint": "dc052b919598480c89ddebc656b6ad1941fcc9a2aba99c535a49cb7e92a0c782",
+      "source": "management",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "management-Efficiency को अर्थसँग सबैभन्दा मिल्ने विकल्प कुन हो?": {
+      "fingerprint": "6503c2417e70363db3b9c6504afc03403a0e9f38ed3b1ce9e10d950414d93455",
+      "source": "management",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "management-Effectiveness को मुख्य आधार के हो?": {
+      "fingerprint": "108972f83faa640c25cc70194bd6fc7b8fd24d1b1a5184ed2b1dd54f072ae1bb",
+      "source": "management",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "management-सेवा केन्द्रले अर्को महिनाको लक्ष्य र कार्ययोजना तय गर्‍यो। यो कुन कार्यको उदाहरण हो?": {
+      "fingerprint": "849efb6b524598d3ce9405fefced9331a7723a247c68ceeb92d6a1917b4b6633",
+      "source": "management",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "management-प्रमुखले तीन कर्मचारीलाई काम र आवश्यक उपकरण बाँड्नुभयो। कुन कार्य प्रमुख छ?": {
+      "fingerprint": "69a294a0b524827742623336df35e6c1ff226ac4e576cd0891d9ffaf5da9777d",
+      "source": "management",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "management-टोलीले लक्ष्यभन्दा कम सेवा दिएको देखेर प्रक्रिया सुधार गरियो। कुन कार्य प्रमुख छ?": {
+      "fingerprint": "a06f5b1291a799611fa8438aef9104d12bc3bae78241d12ec7121eb383a7f28c",
+      "source": "management",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "management-किन व्यवस्थापनका कार्यहरू एकअर्कासँग जोडिन्छन्?": {
+      "fingerprint": "2206443c0bad3af1aac1c85b39dbb1580ad37fb2eb289b892935791479d8306b",
+      "source": "management",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "effects-Which PowerPoint feature changes the effect between two slides?": {
+      "fingerprint": "de6dcd0ff72a3a864d86a91883e4f5b83e4bffb572a56b5c296107044a3bce05",
+      "source": "effects",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "effects-Which feature makes a single object appear on a slide?": {
+      "fingerprint": "7c1485aac398e686455d602d8fff1d66a011e1e5eab0139215cc64d291cd24a7",
+      "source": "effects",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "effects-Which effect removes an object from view during a slide?": {
+      "fingerprint": "ea32e5860c1c5da9f5b33fe7931ca571a81abeceba2c62118e53f544932b2e30",
+      "source": "effects",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "effects-Which animation category draws attention to an already visible object?": {
+      "fingerprint": "b79da3027367ab08607531389545acca6cb473a7e04a75b6141a538e14268a6a",
+      "source": "effects",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "effects-Which animation category moves an object along a specified route?": {
+      "fingerprint": "bbdcd4f1cd3e3a52553142ce3fb191b6bd7518f349f374b5bd77601166c7468b",
+      "source": "effects",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "effects-How many transition effects can be assigned to one slide at a time?": {
+      "fingerprint": "669f372a19528ad1266f8b93ffb4ae443f20602abe90c0891d098802f4590158",
+      "source": "effects",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "effects-Morph is classified by PowerPoint as what?": {
+      "fingerprint": "df452553ddaaafa160a9f9285b56a3fef1e28a3c0a2d5231d1170b345c9200fb",
+      "source": "effects",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "timing-Which animation Start option runs alongside the preceding animation?": {
+      "fingerprint": "0fb40381b929302b9e62f933b8ece2bcd2b4c19fd3074e6940b1f3cc6a045136",
+      "source": "timing",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "timing-Which Start option waits until the preceding animation finishes?": {
+      "fingerprint": "2730820654ffd8eba180ce03328ea407dc09947047f50c4b56f2687186126617",
+      "source": "timing",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "timing-Which setting controls how long an animation effect lasts?": {
+      "fingerprint": "da0895088663a027246e1e7ee6bd7e35b720de8e491731e54b4b2c6a768e6ca9",
+      "source": "timing",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "timing-Which setting inserts waiting time before an effect runs?": {
+      "fingerprint": "2b840253f31c092c345b7d8831925cbd698f8f909c6627c677d29619fd622479",
+      "source": "timing",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "timing-Which command adds an additional effect to an already animated object?": {
+      "fingerprint": "70422ff190fe91011129cd482610ace534a1e8aebea2d561a179427ea15363bc",
+      "source": "timing",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "timing-What do the numbers beside animated objects indicate?": {
+      "fingerprint": "08087f1a70d5cef6716978590deae4f1266aec5b032c877d8327973c474bf73f",
+      "source": "timing",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "recovery-What is the purpose of a data backup?": {
+      "fingerprint": "2aba40dfde3c3b7400b58279574a205798371d5c2d32b6d7c63fbc4e021922d4",
+      "source": "recovery",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "recovery-What does restoring a file from backup do?": {
+      "fingerprint": "8c31eb49993f092cbd8d1d26d4da6c1dc9f33e4ff8fed9d81ea971ff5efe8367",
+      "source": "recovery",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "recovery-Which Windows feature keeps versions of personal files on an external drive or network location?": {
+      "fingerprint": "dd4fb73032911206043919d2f011206cf65d9032ffe80af2a74b03027d7e6945",
+      "source": "recovery",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "recovery-What does Windows System Protection create?": {
+      "fingerprint": "c710e2cfe39947685b5a637a2b2a9f2dc2ebfa240194d2995a8ad4f64cb9a9c9",
+      "source": "recovery",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "recovery-Before a major system change, which preparation provides a system rollback point?": {
+      "fingerprint": "89a8ab61deeaea51502cc144d1e27b064a0bc91482a163a10e9ac9877b5ca2d2",
+      "source": "recovery",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "recovery-A backup was made before yesterday’s edits. What is restored from that copy?": {
+      "fingerprint": "e0fdafb613088900e33fd35cc1a0f4dc77130bc9a8bff177ecacab1f0b60344f",
+      "source": "recovery",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "recovery-Which term covers returning a malfunctioning operating system to a working state?": {
+      "fingerprint": "4ee46d60281e25aaf250d1615c3c9c48ce00ea5226fa9129c13f6c448981e581",
+      "source": "recovery",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "asean-ASEAN कुन मितिमा स्थापना भएको हो?": {
+      "fingerprint": "9abda4561be2baa7c3182d3c49db85cff6ece6cb94c54ba1d4198b0eea6f60be",
+      "source": "asean",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "asean-ASEAN स्थापना गर्ने घोषणा कुन सहरमा हस्ताक्षर भएको थियो?": {
+      "fingerprint": "6ed2d631b56d58183dfed11d83eb86ede558c13b0252c5cb25cee7e62fde607e",
+      "source": "asean",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "asean-यीमध्ये ASEAN को संस्थापक सदस्य कुन हो?": {
+      "fingerprint": "eb3a07e0249a813beef2c6be84d40dcf3bff4308c94cab4e543ead7c750f22d4",
+      "source": "asean",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "asean-26 October 2025 मा ASEAN मा प्रवेश गर्ने राष्ट्र कुन हो?": {
+      "fingerprint": "800a66a93ae8aa2855fdfbd4b03a3b2c95713460584cc224509832730b078a26",
+      "source": "asean",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "eu-युरोपेली संघ स्थापना गर्ने सन्धि कुन हो?": {
+      "fingerprint": "175abd01b1f17d973f0450cf7d44bca04ec3a67db4dfee67f8155dfeb6d8305e",
+      "source": "eu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "eu-Maastricht Treaty कहिलेदेखि लागू भयो?": {
+      "fingerprint": "4d639856f72f179c8aeb126f06602aec48b2a4b3a1f46060d6c8d9b9c66fd871",
+      "source": "eu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "eu-Lisbon Treaty कहिलेदेखि लागू भयो?": {
+      "fingerprint": "26f9f3d8d2e0914d0db0b04445433166d80023c9c674325440a04d3f6801ea3e",
+      "source": "eu",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "records-अभिलेख जीवनचक्रको सामान्य पहिलो चरण कुन हो?": {
+      "fingerprint": "c84bf272c8715d312ef268b23294c8814b44d49395726c294f3a63c74ea68fdd",
+      "source": "records",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "records-अभिलेखलाई व्यवस्थित गरी काममा प्रयोग गर्ने चरण कुन हो?": {
+      "fingerprint": "d318b9481c09b7c6337735c3e07770787f0d67a1f5056542b56f0ece0dbe0e9b",
+      "source": "records",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "records-अभिलेख जीवनचक्रमा disposition ले के समेट्न सक्छ?": {
+      "fingerprint": "29107ba6442a627264cdcd53f12a3425fa4448b4ee71ad2b863a14875ba55c3f",
+      "source": "records",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "records-अभिलेख केवल कागजमै हुन्छ भन्ने भनाइ कस्तो हो?": {
+      "fingerprint": "38e8dff7a2fe3f076c988af5a76e21aeecb662e1ae26547ad072e9bfb87c2b70",
+      "source": "records",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "climate-यीमध्ये हरितगृह ग्यास कुन हो?": {
+      "fingerprint": "51d5435fb74b41c7e0464453bf5deda37fea4276d269d7e3801a01271c73eea6",
+      "source": "climate",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "climate-हरितगृह प्रभाव मुख्यतः केसँग सम्बन्धित छ?": {
+      "fingerprint": "36d3df39f67545a58643e14f0cc5d2404e3cd3a8278e72cc4c0ad110f9ec81a6",
+      "source": "climate",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "climate-यीमध्ये कुन पनि हरितगृह ग्यास हो?": {
+      "fingerprint": "733b86054959e33248caf9ba57336ac10c4a4424687d02b0f6f35f21339e4ac3",
+      "source": "climate",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "vaccine-खोपको मुख्य उद्देश्य के हो?": {
+      "fingerprint": "c5cc83c8c464f94b20767747813c95c2075ad82d6dbc9fa6e290b988ffcba36f",
+      "source": "vaccine",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "vaccine-सबै खोप सुईबाट मात्र दिइन्छन् भन्ने भनाइ सही हो?": {
+      "fingerprint": "f37284b34a33e5f5e2c307b4734e6b9268142d2466f880a0760787091990e111",
+      "source": "vaccine",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "sec-Which term means granting a user permission to perform an action?": {
+      "fingerprint": "e420af19eab85ce5a03019fe39cc1244388a03b9c641a144682a4d9fba314a59",
+      "source": "sec",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "sec-Which principle limits an account to permissions needed for its assigned work?": {
+      "fingerprint": "fa59457b45a93ca22663c4b83b571206be6256903578b1e01fbfa72eb2a37df5",
+      "source": "sec",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "sec-Malicious software disguised as a useful program is called what?": {
+      "fingerprint": "a41b22bc0b1b42141c779ff4eab65caacde42203aae655fd7a1be2dee43f2ebd",
+      "source": "sec",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "sec-Which attack uses many compromised systems to overwhelm one service?": {
+      "fingerprint": "b357b26c23b4e684c056e27e2532e0e4eef2c778d44f63b8054c78e9dabdb20e",
+      "source": "sec",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "sec-What is manipulating people into revealing confidential information called?": {
+      "fingerprint": "b49cc62de6e5263a7d1d639454d84ee84382295e619a28283e24378a69b7b79f",
+      "source": "sec",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "sec-A digital signature primarily helps validate which properties?": {
+      "fingerprint": "3d687859d18e6c06367cfe9bae3ab06c9b8cf5144d1ce26cc96490a75dc5594c",
+      "source": "sec",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "sec-What is encrypted information called?": {
+      "fingerprint": "26d56b6377b47443c774a5ebb33215a43e390101d5b4a0687bed813499776d0c",
+      "source": "sec",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "sec-What is information in an unencrypted form called?": {
+      "fingerprint": "6d959d433db3da30b7aae02112f63f6d47b9c1e9d5d2dd522227c406d3ad416f",
+      "source": "sec",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "sec-Which control watches system events and warns about unauthorized access attempts?": {
+      "fingerprint": "9d3c7be4444184b8fedf70a0dac432d2dd63a1b3d14c846efd924a289eb9f27b",
+      "source": "sec",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    },
+    "sec-A password and a physical security token belong to how many factor categories?": {
+      "fingerprint": "e0cfe47deb7067467b0c9cb1042a5ed67ec5e485d227c1c1d853f0e6ea70021a",
+      "source": "sec",
+      "reviewedOn": "2026-12-16",
+      "status": "source-compared"
+    }
+  }
+}
