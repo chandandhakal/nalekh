@@ -72,3 +72,10 @@ Six original Nepali letter exercises are available at `#letters`, with formatted
 
 ### Malpot computer-operator course
 Open `#malpot` for 12 ordered lessons: vocabulary, fictional record transcription, three original essays, four letters/applications, an internal note, a notice and a work report. Each lesson uses the existing guided hands, layouts and progress tracking; the detail view offers five-minute practice and a text download. Essays include structure guidance, and letters have formatted previews. Suggested accuracy targets are learning goals, not PSC marks. This is typing practice, not a land-registration application or legal workflow.
+
+### Bharatpur exam workspace
+The default entry is now the preparation dashboard. Existing lesson fragments redirect to tutor.html. Run npm test and npm run build. The generated dist/index.html and dist/tutor.html can also be opened locally without the server when kept together. File-mode storage varies across browsers. Web and file origins do not share local history.
+
+The two supplied Bharatpur notices govern total marks, timing and pass thresholds. The provisional breakdown uses the [PSC Computer Operator syllabus](https://psc.gov.np/site_uploads/course/2024020706362365c324e776b76.pdf), pages 3–7 and 11–12. The municipal notice does not confirm negative marking, typing layout or specific software. Penalty is off by default. Study-day checkboxes represent planned minutes. Marks from user-completed rubrics are estimates.
+
+The model bank is partial. Source links in bank.js are references for review, not a claim of independent verification or official past questions. GK coverage currently emphasizes constitutional rights and SDGs, and public management emphasizes governance and information rights. Verify amendments and current affairs before extending scored content. Tests enforce question integrity and quota counts, not factual correctness. Review the answer and all distractors against primary references before release.

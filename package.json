@@ -1,1 +1,14 @@
-{"name":"akshar-nepali-typing","version":"1.0.0","private":true,"scripts":{"dev":"node server.mjs","build":"node build.mjs","test":"node --test"},"type":"module"}
+{
+  "name": "akshar-nepali-typing",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "test": "node --test",
+    "preview": "node server.mjs --dist",
+    "verify:content": "node verify-content.mjs",
+    "check": "npm test && npm run verify:content && npm run build"
+  },
+  "type": "module"
+}
