@@ -21,3 +21,17 @@ export function encodeGrapheme(text,layout){if(layout!=='preeti')return encodeDi
 // Visual Preeti order: short i precedes a cluster; reph follows the remaining cluster.
 let prefix='',suffix='';if(text.includes('ि')){prefix='l';text=text.replace('ि','');}if(text.startsWith('र्')&&text.length>2){suffix='{';text=text.slice(2);}return prefix+encodeDirect(text,preetiEntries)+suffix;}
 export function compile(text,layout){text=normalizeText(text);let keys='';const units=[...new Intl.Segmenter('ne',{granularity:'grapheme'}).segment(text)].map(({segment})=>{let part,literal=false;try{part=encodeGrapheme(segment,layout);}catch(error){if(/^[,;:!?"'—–-]$/.test(segment)){part=segment;literal=true;}else throw error;}const unit={text:segment,keys:part,literal,start:keys.length,end:keys.length+part.length};keys+=part;return unit;});return {text,keys,units};}
+// System Unicode input passes through. US keys use Romanized when no drill is selected.
+export function nepaliInput(value,layout='native'){
+ const map=layouts[layout==='native'?'romanized':layout].map
+ if(layout!=='preeti')return Array.from(value,k=>map[k]??k).join('').normalize('NFC')
+ const pairs=Object.fromEntries(preetiEntries.filter(([,key])=>key.length===2).map(([glyph,key])=>[key,glyph]))
+ let output=''
+ for(let i=0;i<value.length;i++){
+  const pair=pairs[value.slice(i,i+2)]
+  if(pair){output+=pair;i++}
+  else output+=value[i]==='m'?'◌':map[value[i]]??value[i]
+ }
+ return output.replace(/ि((?:[क-ह]्)*[क-ह])/g,'$1ि')
+  .replace(/((?:[क-ह]्)*[क-ह][ा-ौ]*)र्/g,'र्$1').normalize('NFC')
+}

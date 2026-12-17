@@ -1,4 +1,4 @@
-import {compile} from './layouts.js'
+import {compile,nepaliInput} from './layouts.js'
 import {calculate} from './formula.js'
 import {learning} from './learning.js'
 import {cleanProgress} from './progress.js'
@@ -127,16 +127,22 @@ function finish(){
 }
 
 function layouts(){
- return '<label>Nepali input <select id="layout">'+Object.entries({native:'System Nepali Unicode',preeti:'Preeti key drill',traditional:'Traditional key drill',romanized:'Romanized key drill'}).map(([v,x])=>'<option value="'+v+'" '+(state.layout===v?'selected':'')+'>'+x+'</option>').join('')+'</select></label><p>For Unicode, enable your Nepali input source. Key drills compare US keyboard sequences from the tutor and display raw keys. Bharatpur has not specified a layout.</p>'
+ return '<label>Nepali input <select id="layout">'+Object.entries({native:'Nepali Unicode / Romanized',preeti:'Preeti key drill',traditional:'Traditional key drill',romanized:'Romanized key drill'}).map(([v,x])=>'<option value="'+v+'" '+(state.layout===v?'selected':'')+'>'+x+'</option>').join('')+'</select></label><p>Use your Nepali keyboard or type Romanized keys (k → क, ki → कि). For key drills, use a US keyboard. Bharatpur has not specified a layout.</p>'
 }
 function typing(){
  show(heading('५ मिनेट • FIVE MINUTES','News typing exam','A randomized, original 200-word news summary is shown in full. Type over it yourself for five minutes, then review WPM, accuracy and missed words.')+
  grid([card('<small>200 WORDS · 5 MINUTES</small><h2>नेपाली</h2>'+layouts()+btn('Start Nepali','ne','primary')),card('<small>200 WORDS · 5 MINUTES</small><h2>English</h2><p>Use an English keyboard. The timer begins when you type your first character.</p>'+btn('Start English','en','primary')+btn('Guided drills','englishLesson')),card('<small>NEWS PRACTICE</small><h2>How it works</h2><p>Each attempt randomly selects from recent Nepal economy, digital service and public administration topics. Sources are linked on the exam screen.</p>'+link('Nepali lessons & 3D hands →','tutor.html#learn','line')+link('Reading room →','tutor.html#library','line')+link('Typing history →','tutor.html#progress','line'))]))
 }
 let examWords
+function examInput(value){
+ return ne&&state.layout==='native'?nepaliInput(value):value.normalize('NFC')
+}
+function examDisplay(value){
+ return ne&&state.layout!=='native'?nepaliInput(value,state.layout):value
+}
 function paintCopy(entry){
- const before=entry.value.slice(0,entry.selectionStart??entry.value.length).normalize('NFC')
- const typed=entry.value.normalize('NFC').match(/\S+/g)||[]
+ const before=examInput(entry.value.slice(0,entry.selectionStart??entry.value.length))
+ const typed=examInput(entry.value).match(/\S+/g)||[]
  const index=(before.match(/\S+\s+/g)||[]).length
  const offset=before.match(/\S+$/)?.[0].length||0
  const cursor='<i id="position" aria-hidden="true"></i>'
@@ -146,7 +152,7 @@ function paintCopy(entry){
   let html=esc(text)
   if(value===keys)html='<span class="hit">'+html+'</span>'
   else if(value && (i<typed.length-1||/\s$/.test(entry.value)||!keys.startsWith(value))){
-   html='<span class="miss">'+esc(value)+'</span>'
+   html='<span class="miss">'+esc(examDisplay(value))+'</span>'
   }else if(value){
    const done=units.filter(u=>u.end<=value.length).map(u=>u.text).join('')
    html='<span class="hit">'+esc(done)+'</span>'+esc(text.slice(done.length))
@@ -155,7 +161,7 @@ function paintCopy(entry){
   if(i===index && !html.includes(cursor)){
    if(!offset)html=cursor+html
    else if(offset===value.length)html+=cursor
-   else html=html.replace('>'+esc(value)+'<','>'+esc(value.slice(0,offset))+cursor+esc(value.slice(offset))+'<')
+   else html=html.replace('>'+esc(examDisplay(value))+'<','>'+esc(examDisplay(value.slice(0,offset)))+cursor+esc(examDisplay(value.slice(offset)))+'<')
    if(!html.includes(cursor))html+=cursor
   }
   return '<span class="exam-word">'+html+'</span>'
@@ -185,9 +191,9 @@ function typeTest(isNe){
 }
 function endType(){
  stop()
- const r=compare(copy,$('#entry').value,ne?state.layout:'native'),m=marks(r.correct,ne),name=ne?'Nepali':'English'
+ const r=compare(copy,examInput($('#entry').value),ne?state.layout:'native'),m=marks(r.correct,ne),name=ne?'Nepali':'English'
  record(name,r.correct/5+' WPM')
- const recap=card('<h2>'+name+' · '+m+'/5</h2><p>'+r.correct+' correct of '+r.typed+' typed · '+r.correct/5+' correct WPM (fixed 5 min)</p><p>Practice estimate. Unattempted words earn no credit. Expected → entered</p>'+r.missed.map(x=>'<div>'+esc(x.join(' → '))+'</div>').join(''))
+ const recap=card('<h2>'+name+' · '+m+'/5</h2><p>'+r.correct+' correct of '+r.typed+' typed · '+r.correct/5+' correct WPM (fixed 5 min)</p><p>Practice estimate. Unattempted words earn no credit. Expected → entered</p>'+r.missed.map(x=>'<div>'+esc(x[0]+' → '+examDisplay(x[1]))+'</div>').join(''))
  if(full){parts.push({m,recap});if(ne)typeTest(false);else workspace();return}
  show(recap+btn('Back to typing','back'))
 }

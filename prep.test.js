@@ -4,7 +4,14 @@ import {readFileSync} from 'node:fs'
 import {bank,sources,weights,titles} from './bank.js'
 import {days,guide} from './course.js'
 import {paper,score,marks,compare,passage,lab,points} from './model.js'
-import {compile} from './layouts.js'
+import {nepaliInput,compile} from './layouts.js'
+test('Nepali keyboard input renders Devanagari across layouts',()=>{
+ assert.equal(nepaliInput('nepalI'), 'नेपाली')
+ assert.equal(nepaliInput('नेपाली'), 'नेपाली')
+ assert.equal(nepaliInput('ki','romanized'),'कि')
+ assert.equal(nepaliInput('ls','preeti'),'कि')
+ assert.equal(nepaliInput('s','traditional'),'क')
+})
 test('unique question keys, options, explanations and HTTPS sources',()=>{
  assert.equal(new Set(bank.map(q=>q.id)).size,bank.length)
  assert.equal(new Set(bank.map(q=>q.question)).size,bank.length)
@@ -113,6 +120,13 @@ test('written and practical deadlines include elapsed time after a suspended tab
   assert.match(els['#copy-line'].innerHTML,/class="miss">xyz/)
   now+=300000;tick()
   assert.match(screen.innerHTML,/correct WPM/)
+  entry.value=''
+  go('typing');click('ne')
+  entry.value='kkk '
+  screen.oninput({target:entry})
+  assert.match(els['#copy-line'].innerHTML,/class="miss">ककक/)
+  now+=300000;tick()
+  assert.match(screen.innerHTML,/→ ककक/)
   entry.value=''
   go('lab');click('full');screen.oninput({target:{id:'entry',value:'x'}});now+=300000;tick()
   assert.match(screen.innerHTML,/ENGLISH/)
