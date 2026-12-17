@@ -1,6 +1,17 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
+import {HandGuide} from './hand-guide.js'
+test('lesson keyboard gives each Shift hand a separate target',()=>{
+ const markup=readFileSync('app.js','utf8')
+ const shifts=Array.from(markup.matchAll(/data-hand-key="(ShiftLeft|ShiftRight)" data-action="shift"/g),m=>({handKey:m[1],action:'shift'}))
+ const datasets=[{key:'f'},{key:' '},...shifts]
+ const bounds=left=>({left,top:0,width:40,height:40})
+ const stage={getBoundingClientRect:()=>bounds(0)}
+ const keyboard={querySelectorAll:()=>datasets.map((dataset,i)=>({dataset,getBoundingClientRect:()=>bounds(i*40)}))}
+ const {keys}=HandGuide.prototype.geometry.call({stage,keyboard})
+ assert.ok(keys.get('ShiftLeft').x<keys.get('ShiftRight').x)
+})
 import {bank,sources,weights,titles} from './bank.js'
 import {days,guide} from './course.js'
 import {paper,score,marks,compare,passage,lab,points} from './model.js'

@@ -25,7 +25,7 @@ const row=content=>'<div class="row">'+content+'</div>'
 const box=(label,n)=>'<div><small>'+label+'</small><strong>'+n+'</strong></div>'
 const section=(t)=>bank.filter(q=>q.topic===t)
 const source=q=>'<a class="source" target="_blank" rel="noopener" href="'+esc(sources[q.src])+'">Reference ↗ · '+new URL(sources[q.src]).hostname+'</a>'
-const nav={home:'Overview',study:'Syllabus',quiz:'MCQs',typing:'Typing',lab:'Practical',oral:'Interview',review:'Review'}
+const nav={home:'Overview',study:'Syllabus',quiz:'MCQs',typing:'5-min exam',lab:'Practical',oral:'Interview',review:'Review'}
 const clock=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0')
 const record=(test,result)=>{state.history.unshift({test,result,date:new Date().toLocaleDateString()});state.history=state.history.slice(0,500);save()}
 let sessionSeconds=0
@@ -48,7 +48,7 @@ function home(){
  const completed=Object.values(state.completed).filter(Boolean).length
  const done=list.reduce((s,[,m],i)=>s+(state.done[d+'-'+i]?m:0),0)
  const last=name=>state.history.find(x=>x.test===name)?.result||'—'
- show('<div class="hero"><div><small>BHARATPUR　/　LEVEL 5　•　भूमि प्रशासन</small><h1>Computer Operator</h1><p>आजको तयारी · Day '+(d+1)+' of 15</p>'+row(link('Start studying →','#study/'+topic,'primary')+link('Take a mock','#quiz','outline'))+'</div><div class="dial" style="--p:'+done/270*100+'%"><div><strong>'+done+'</strong>of 270 min</div></div></div>'+
+ show('<div class="hero"><div><small>BHARATPUR　/　LEVEL 5　•　भूमि प्रशासन</small><h1>Computer Operator</h1><p>आजको तयारी · Day '+(d+1)+' of 15</p>'+row(link('Start studying →','#study/'+topic,'primary')+link('Learn typing with 3D hands','tutor.html#learn','outline')+link('5-min typing exam','#typing','outline')+link('Take a mock','#quiz','outline'))+'</div><div class="dial" style="--p:'+done/270*100+'%"><div><strong>'+done+'</strong>of 270 min</div></div></div>'+
  '<div class="metrics">'+box('Written',last('Written'))+box('Practical',last('Practical'))+box('Nepali',last('Nepali'))+box('English',last('English'))+'</div>'+
  '<div class="split">'+card(row('<h2>Study plan</h2><select id="day" aria-label="Study day">'+days.map((_,i)=>'<option value="'+i+'" '+(i===d?'selected':'')+'>Day '+(i+1)+'</option>').join('')+'</select>')+'<p>'+days[d]+'</p>'+list.map(([name,m,path],i)=>'<div class="task"><input aria-label="Completed '+name+'" data-check="'+d+'-'+i+'" type="checkbox" '+(state.done[d+'-'+i]?'checked':'')+'>'+link(name,'#'+path)+'<span>'+m+' min →</span></div>').join(''))+
  '<aside>'+card('<small>QUICK PRACTICE</small><h2>अभ्यास कक्ष</h2><p>'+completed+' / 13 chapters reviewed</p>'+[['Chapter PDFs & resources','#resources'],['Typing with hand guides','tutor.html#learn'],['Malpot documents','tutor.html#malpot'],['Written exam · 45 min','#quiz'],['Practical exam · 45 min','#lab'],['Mistakes · '+state.errors.length,'#review']].map(([name,path])=>link(name+' ↗',path,'line')).join(''))+card('<small>EXAM NOTE</small><p>Written 40/100 · Practical 25/50 to pass. Interview marks and exam date unconfirmed. Time above counts checked tasks.</p>')+'</aside></div>')
@@ -130,8 +130,8 @@ function layouts(){
  return '<label>Nepali input <select id="layout">'+Object.entries({native:'Nepali Unicode / Romanized',preeti:'Preeti key drill',traditional:'Traditional key drill',romanized:'Romanized key drill'}).map(([v,x])=>'<option value="'+v+'" '+(state.layout===v?'selected':'')+'>'+x+'</option>').join('')+'</select></label><p>Use your Nepali keyboard or type Romanized keys (k → क, ki → कि). For key drills, use a US keyboard. Bharatpur has not specified a layout.</p>'
 }
 function typing(){
- show(heading('५ मिनेट • FIVE MINUTES','News typing exam','A randomized, original 200-word news summary is shown in full. Type over it yourself for five minutes, then review WPM, accuracy and missed words.')+
- grid([card('<small>200 WORDS · 5 MINUTES</small><h2>नेपाली</h2>'+layouts()+btn('Start Nepali','ne','primary')),card('<small>200 WORDS · 5 MINUTES</small><h2>English</h2><p>Use an English keyboard. The timer begins when you type your first character.</p>'+btn('Start English','en','primary')+btn('Guided drills','englishLesson')),card('<small>NEWS PRACTICE</small><h2>How it works</h2><p>Each attempt randomly selects from recent Nepal economy, digital service and public administration topics. Sources are linked on the exam screen.</p>'+link('Nepali lessons & 3D hands →','tutor.html#learn','line')+link('Reading room →','tutor.html#library','line')+link('Typing history →','tutor.html#progress','line'))]))
+ show(heading('५ मिनेट • FIVE MINUTES','Typing practice','Learn at your own pace with animated hands, or take a five-minute exam in Nepali or English.')+
+ grid([card('<small>GUIDED LESSONS</small><h2>Learn Nepali typing</h2><p>Follow the animated 3D hands on the keyboard. Practise each finger, then try stories, letters and Malpot documents.</p>'+link('Learn with 3D hands','tutor.html#learn','primary')+link('Reading room →','tutor.html#library','line')+link('Typing history →','tutor.html#progress','line')),card('<small>200 WORDS · 5 MINUTES</small><h2>नेपाली</h2>'+layouts()+btn('Start Nepali','ne','primary')),card('<small>200 WORDS · 5 MINUTES</small><h2>English</h2><p>Use an English keyboard. The timer begins when you type your first character.</p>'+btn('Start English','en','primary')+btn('Guided drills','englishLesson'))]))
 }
 let examWords
 function examInput(value){
@@ -243,7 +243,7 @@ function render(){
  const [path,num]=location.hash.slice(1).split('/')
  route=path==='resources'?'resources':path==='sources'?'sources':Object.hasOwn(nav,path)?path:'home'
  t=titles[Number(num)]?Number(num):0
- $('#nav').innerHTML=Object.entries(nav).map(([k,x])=>link(x,'#'+k,k===route?'selected':'')).join('')
+ $('#nav').innerHTML=Object.entries(nav).map(([k,x])=> (k==='typing'?link('Learn','tutor.html#learn'):'')+link(x,'#'+k,k===route?'selected':'')).join('')
  ;({home,study,quiz:quizHome,typing,lab:labHome,oral,review,resources:readingLibrary,sources:sourceDesk})[route]()
 }
 root.onbeforeinput=e=>{

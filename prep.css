@@ -9,7 +9,7 @@ a{text-decoration:none;font-weight:600;color:var(--blue)}
 .logo span{color:#f45551}
 nav{gap:4px}
 nav a,button,.primary,.outline,select{font:inherit;font-weight:600;font-size:14px;border-radius:10px;padding:10px 15px;display:inline-block;cursor:pointer}
-nav a{color:var(--muted)}
+nav a{white-space:nowrap;color:var(--muted)}
 button,select{border:1px solid var(--line);background:var(--paper);color:var(--ink)}
 button+button{margin-left:5px}
 button:hover,a:hover,.selected{color:var(--blue);background:var(--soft)}

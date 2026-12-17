@@ -97,7 +97,7 @@ export class HandGuide {
     const rect = this.stage.getBoundingClientRect();
     if (!rect.width || !rect.height) return null;
     const keys = new Map();
-    for (const el of this.keyboard.querySelectorAll('[data-key], [data-action], [data-hand-key]')) {
+    for (const el of this.keyboard.querySelectorAll('[data-key], [data-action="backspace"], [data-hand-key]')) {
       const bounds = el.getBoundingClientRect();
       const key = el.dataset.handKey || (el.dataset.action === 'backspace' ? 'Backspace' : physicalKey(el.dataset.key));
       keys.set(key, { x: bounds.left - rect.left + bounds.width / 2, y: bounds.top - rect.top + bounds.height / 2, width: bounds.width, height: bounds.height });
