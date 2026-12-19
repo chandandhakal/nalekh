@@ -4,8 +4,8 @@ import {extname,resolve,sep} from 'node:path'
 const dir=process.argv.includes('--dist')?'dist':'.'
 const port=Number(process.env.PORT||5173)
 const root=resolve(dir)
-const types={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.json':'application/json','.webmanifest':'application/manifest+json','.svg':'image/svg+xml'}
-const allowed=new Set(['index.html','tutor.html','prep.css','prep.js','bank.js','expanded-bank.js','course.js','model.js','learning.js','formula.js','progress.js','app.js','style.css','layouts.js','content.js','engine.js','hand-guide.js','hand-renderer.js','pwa.js','manifest.webmanifest','icon.svg','sw.js'])
+const types={'.pdf':'application/pdf','.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.json':'application/json','.webmanifest':'application/manifest+json','.svg':'image/svg+xml'}
+const allowed=new Set(['Bharatpur-MCQ-v1.pdf','index.html','tutor.html','prep.css','prep.js','bank.js','expanded-bank.js','course.js','model.js','learning.js','formula.js','progress.js','app.js','style.css','layouts.js','content.js','engine.js','hand-guide.js','hand-renderer.js','pwa.js','manifest.webmanifest','icon.svg','sw.js'])
 http.createServer(async(req,res)=>{
  try{
   const name=decodeURIComponent(new URL(req.url,'http://localhost').pathname).slice(1)||'index.html'

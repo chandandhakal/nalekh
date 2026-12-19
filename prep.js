@@ -51,7 +51,7 @@ function home(){
  show('<div class="hero"><div><small>BHARATPUR　/　LEVEL 5　•　भूमि प्रशासन</small><h1>Computer Operator</h1><p>आजको तयारी · Day '+(d+1)+' of 15</p>'+row(link('Start studying →','#study/'+topic,'primary')+link('Learn typing with 3D hands','tutor.html#learn','outline')+link('5-min typing exam','#typing','outline')+link('Take a mock','#quiz','outline'))+'</div><div class="dial" style="--p:'+done/270*100+'%"><div><strong>'+done+'</strong>of 270 min</div></div></div>'+
  '<div class="metrics">'+box('Written',last('Written'))+box('Practical',last('Practical'))+box('Nepali',last('Nepali'))+box('English',last('English'))+'</div>'+
  '<div class="split">'+card(row('<h2>Study plan</h2><select id="day" aria-label="Study day">'+days.map((_,i)=>'<option value="'+i+'" '+(i===d?'selected':'')+'>Day '+(i+1)+'</option>').join('')+'</select>')+'<p>'+days[d]+'</p>'+list.map(([name,m,path],i)=>'<div class="task"><input aria-label="Completed '+name+'" data-check="'+d+'-'+i+'" type="checkbox" '+(state.done[d+'-'+i]?'checked':'')+'>'+link(name,'#'+path)+'<span>'+m+' min →</span></div>').join(''))+
- '<aside>'+card('<small>QUICK PRACTICE</small><h2>अभ्यास कक्ष</h2><p>'+completed+' / 13 chapters reviewed</p>'+[['Chapter PDFs & resources','#resources'],['Typing with hand guides','tutor.html#learn'],['Malpot documents','tutor.html#malpot'],['Written exam · 45 min','#quiz'],['Practical exam · 45 min','#lab'],['Mistakes · '+state.errors.length,'#review']].map(([name,path])=>link(name+' ↗',path,'line')).join(''))+card('<small>EXAM NOTE</small><p>Written 40/100 · Practical 25/50 to pass. Interview marks and exam date unconfirmed. Time above counts checked tasks.</p>')+'</aside></div>')
+ '<aside>'+card('<small>QUICK PRACTICE</small><h2>अभ्यास कक्ष</h2><p>'+completed+' / 13 chapters reviewed</p>'+[['Bharatpur MCQ guide · PDF','#bharatpur'],['Chapter PDFs & resources','#resources'],['Typing with hand guides','tutor.html#learn'],['Malpot documents','tutor.html#malpot'],['Written exam · 45 min','#quiz'],['Practical exam · 45 min','#lab'],['Mistakes · '+state.errors.length,'#review']].map(([name,path])=>link(name+' ↗',path,'line')).join(''))+card('<small>EXAM NOTE</small><p>Written 40/100 · Practical 25/50 to pass. Interview marks and exam date unconfirmed. Time above counts checked tasks.</p>')+'</aside></div>')
 }
 const readingFiles=[
  "https://www.computeroperatorexam.com/computer-operator-notes/pdfs/Computer%20Fundamentals%20-%20PDF%20Note%20-%20ComputerOperatorExam.com.pdf",
@@ -71,9 +71,20 @@ function reading(i){
  const general=i<2
  return card('<small>IT STUDY · '+(general?'PAPER I':'UNIT '+String(i-1).padStart(2,'0'))+'</small>'+external((general?'Practice online · ':'Read PDF · ')+titles[i],general?'https://www.computeroperatorexam.com/general-awareness-public-management':readingFiles[i-2])+link('All chapter resources →','#resources'))
 }
+function guideLink(){
+ return card(row('<strong>Bharatpur MCQ guide · v1</strong>'+link('Read PDF →','#bharatpur','primary')))
+}
+function guideReader(){
+ const pdf='Bharatpur-MCQ-v1.pdf'
+ show(row(link('← Chapter PDFs','#resources')+link('MCQs','#quiz'))+
+ '<h1>Bharatpur MCQ guide</h1>'+
+ row('<a class="primary" href="'+pdf+'" target="_blank" rel="noopener">Open full PDF ↗</a><a href="'+pdf+'" download>Download PDF</a>')+
+ '<p>Study material · Version 1. If your browser shows only the first page, open the full PDF above.</p>'+
+ '<iframe style="height:80vh;padding:0" title="Bharatpur MCQ study guide" src="'+pdf+'#view=FitH"></iframe>')
+}
 function readingLibrary(){
  const site='https://www.computeroperatorexam.com/'
- show(heading('IT STUDY · ONLINE LIBRARY','Chapter PDFs & resources','Open a source in a new tab. The numbers show the federal practice mix. Return here for revision notes and exercises.')+
+ show(heading('IT STUDY · ONLINE LIBRARY','Chapter PDFs & resources','Open a source in a new tab. The numbers show the federal practice mix. Return here for revision notes and exercises.')+guideLink()+
  grid(titles.map((name,i)=>card('<small>'+(i<2?'GENERAL':'UNIT '+(i-1))+' · '+weights[i]+' MCQs</small><h2>'+name+'</h2>'+external(i<2?'GK & management practice':'Open chapter PDF',i<2?site+'general-awareness-public-management':readingFiles[i-2])+link('Review chapter →','#study/'+i,'line'))))+
  card('<h2>More from IT Study</h2><p>Check the recruiting body and year before using a paper. Subjective questions are optional revision for this municipal MCQ exam.</p>'+[['Notes directory','computer-operator-notes'],['Syllabus','computer-operator-syllabus'],['MCQ library','computer-operator-mcq'],['Exam sets by institution','institutes'],['Subjective past papers','past-papers']].map(([name,path])=>external(name,site+path)).join('')))
 }
@@ -87,7 +98,7 @@ function study(){
  card('<h2>'+lesson.title+'</h2><table><tbody>'+lesson.rows.map(([term,meaning])=>'<tr><th scope="row">'+esc(term)+'</th><td>'+esc(meaning)+'</td></tr>').join('')+'</tbody></table><h3>Worked example</h3><p>'+esc(lesson.example)+'</p><h3>Common mistake</h3><p>'+esc(lesson.trap)+'</p>')+card('<h2>Recall cards</h2>'+qs.map(q=>'<details><summary>'+esc(q.question)+'</summary><p>'+esc(q.explanation)+'</p>'+source(q)+'</details>').join(''))+'</article></div>')
 }
 function quizHome(){
- show(card('<small>पुराना प्रश्नपत्र · EXTERNAL ARCHIVES</small><h2>Computer Operator papers & books</h2>'+btn('Scribd · 18-question answer sheet','scribd','primary')+'<p>Open a listing and select View. These third-party listings have no verified answer key here. The federal papers may differ from Bharatpur.</p>'+
+ show(guideLink()+card('<small>पुराना प्रश्नपत्र · EXTERNAL ARCHIVES</small><h2>Computer Operator papers & books</h2>'+btn('Scribd · 18-question answer sheet','scribd','primary')+'<p>Open a listing and select View. These third-party listings have no verified answer key here. The federal papers may differ from Bharatpur.</p>'+
  [['नेपाल विविध · २०८२/०२/०३',3],['नेपाल विविध · २०८१/०२/०४',4],['संघीय संसद · २०८२/०२/०९ · separate service',2]].map(([name,id])=>'<a class="line" target="_blank" rel="noopener" href="https://www.loksewabishes.com/resources/default-'+id+'">'+name+' ↗</a>').join('')+
  '<details><summary>Preparation books</summary><p>Computer Operator (प्रथम पत्र, द्वितीय पत्र) — Jhanak Thapa, Mitra Prasad Ghimire and Suresh Singhi. Focus on Paper I for this written test.</p><p>कम्प्युटर सीप परीक्षण र अन्तर्वार्ता तयारी — Devraj Luitel and Nakendra Bahadur Thapa.</p><a class="line" target="_blank" rel="noopener" href="https://www.hamropustak.com/category/computer-operator-loksewa">View book listings ↗</a></details>')+
  heading('WRITTEN • 100 MARKS','Choose your practice','The 392 existing MCQs below are AI-written practice questions. No past-paper questions are included in these scores. See Sources & exam rules for coverage. Questions may repeat between tests.')+grid([
@@ -241,10 +252,10 @@ function download(filename,content){
 function render(){
  stop();quiz=null;full=false;parts=[]
  const [path,num]=location.hash.slice(1).split('/')
- route=path==='resources'?'resources':path==='sources'?'sources':Object.hasOwn(nav,path)?path:'home'
+ route=path==='bharatpur'?'bharatpur':path==='resources'?'resources':path==='sources'?'sources':Object.hasOwn(nav,path)?path:'home'
  t=titles[Number(num)]?Number(num):0
  $('#nav').innerHTML=Object.entries(nav).map(([k,x])=> (k==='typing'?link('Learn','tutor.html#learn'):'')+link(x,'#'+k,k===route?'selected':'')).join('')
- ;({home,study,quiz:quizHome,typing,lab:labHome,oral,review,resources:readingLibrary,sources:sourceDesk})[route]()
+ ;({home,study,quiz:quizHome,typing,lab:labHome,oral,review,bharatpur:guideReader,resources:readingLibrary,sources:sourceDesk})[route]()
 }
 root.onbeforeinput=e=>{
  if(active&&Date.now()>=deadline){e.preventDefault();tick()}
